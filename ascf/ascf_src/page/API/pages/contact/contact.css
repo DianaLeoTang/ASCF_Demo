@@ -1,0 +1,29 @@
+@import '../../../common/lib/asui.css';
+
+input {
+  width: 100%;
+}
+
+.picture-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.user {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-bottom: 24px;
+  margin-top: 24px;
+  background: rgba(0, 0, 0, 0.05);
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.picture {
+  width: 80px;
+  height: 80px;
+}

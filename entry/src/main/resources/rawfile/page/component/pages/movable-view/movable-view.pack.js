@@ -1,0 +1,66 @@
+/*
+ * ATTENTION: An "eval-source-map" devtool has been used.
+ * This devtool is neither made for production nor for readable output files.
+ * It uses "eval()" calls to create a separate source file with attached SourceMaps in the browser devtools.
+ * If you are trying to read the output file, select a different devtool (https://webpack.js.org/configuration/devtool/)
+ * or disable the default devtool with "devtool: false".
+ * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
+ */
+/******/ (() => { // webpackBootstrap
+/******/ 	var __webpack_modules__ = ({
+
+/***/ "./page/component/pages/movable-view/movable-view.css?type=page":
+/*!**********************************************************************!*\
+  !*** ./page/component/pages/movable-view/movable-view.css?type=page ***!
+  \**********************************************************************/
+/***/ ((module) => {
+
+eval("module.exports = {\n            segs:[\".movable-area-ui {\\n  width: 200px;\\n  height: 200px;\\n  background-color: rgba(0, 0, 0, 0.1);\\n}\\n\\n.movable-view-ui {\\n  display: flex;\\n  width: 50px;\\n  height: 50px;\\n  margin-left: 75px;\\n  margin-top: 75px;\\n  background-color: #0A59F7;\\n  justify-content: center;\\n  align-items: center;\\n  -webkit-text-fill-color: white;\\n}\\n\\n.movable-area-space{\\n  margin-bottom: 24px;\\n}\"],\n            info:{path:\"page/component/pages/movable-view/movable-view\", type:\"page\"}\n        }//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiLi9wYWdlL2NvbXBvbmVudC9wYWdlcy9tb3ZhYmxlLXZpZXcvbW92YWJsZS12aWV3LmNzcz90eXBlPXBhZ2UuanMiLCJtYXBwaW5ncyI6IkFBQUE7QUFDQTtBQUNBO0FBQ0EiLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8vLi9wYWdlL2NvbXBvbmVudC9wYWdlcy9tb3ZhYmxlLXZpZXcvbW92YWJsZS12aWV3LmNzcz8wM2JkIl0sInNvdXJjZXNDb250ZW50IjpbIm1vZHVsZS5leHBvcnRzID0ge1xuICAgICAgICAgICAgc2VnczpbXCIubW92YWJsZS1hcmVhLXVpIHtcXG4gIHdpZHRoOiAyMDBweDtcXG4gIGhlaWdodDogMjAwcHg7XFxuICBiYWNrZ3JvdW5kLWNvbG9yOiByZ2JhKDAsIDAsIDAsIDAuMSk7XFxufVxcblxcbi5tb3ZhYmxlLXZpZXctdWkge1xcbiAgZGlzcGxheTogZmxleDtcXG4gIHdpZHRoOiA1MHB4O1xcbiAgaGVpZ2h0OiA1MHB4O1xcbiAgbWFyZ2luLWxlZnQ6IDc1cHg7XFxuICBtYXJnaW4tdG9wOiA3NXB4O1xcbiAgYmFja2dyb3VuZC1jb2xvcjogIzBBNTlGNztcXG4gIGp1c3RpZnktY29udGVudDogY2VudGVyO1xcbiAgYWxpZ24taXRlbXM6IGNlbnRlcjtcXG4gIC13ZWJraXQtdGV4dC1maWxsLWNvbG9yOiB3aGl0ZTtcXG59XFxuXFxuLm1vdmFibGUtYXJlYS1zcGFjZXtcXG4gIG1hcmdpbi1ib3R0b206IDI0cHg7XFxufVwiXSxcbiAgICAgICAgICAgIGluZm86e3BhdGg6XCJwYWdlL2NvbXBvbmVudC9wYWdlcy9tb3ZhYmxlLXZpZXcvbW92YWJsZS12aWV3XCIsIHR5cGU6XCJwYWdlXCJ9XG4gICAgICAgIH0iXSwibmFtZXMiOltdLCJzb3VyY2VSb290IjoiIn0=\n//# sourceURL=webpack-internal:///./page/component/pages/movable-view/movable-view.css?type=page\n");
+
+/***/ }),
+
+/***/ "./page/component/pages/movable-view/movable-view.hxml":
+/*!*************************************************************!*\
+  !*** ./page/component/pages/movable-view/movable-view.hxml ***!
+  \*************************************************************/
+/***/ ((__unused_webpack_module, __unused_webpack_exports, __webpack_require__) => {
+
+eval("var render = function () {\n  var _vm = this,\n    _o = _vm._o,\n    _n = _vm._n,\n    _s = _vm._s,\n    _l = _vm._l,\n    _t = _vm._t,\n    _q = _vm._q,\n    _i = _vm._i,\n    _m = _vm._m,\n    _f = _vm._f,\n    _k = _vm._k,\n    _b = _vm._b,\n    _v = _vm._v,\n    _e = _vm._e,\n    _u = _vm._u,\n    _g = _vm._g,\n    _d = _vm._d,\n    _p = _vm._p,\n    _c = _vm._c,\n    $style = _vm.$style,\n    $class = _vm.$class,\n    $slots = _vm.$slots,\n    eventHappen = _vm.eventHappen;\n  return _c('q-page', {\n    attrs: {\n      \"data-internal-update-trigger\": _vm.$dataprops.internal__updateTrigger\n    }\n  }, [_c('q-as-cell', {\n    attrs: {\n      \"title\": \"direction:all\",\n      \"subtitle\": \"所有方向均可移动\"\n    }\n  }, [_c('q-movable-area', {\n    staticClass: \"movable-area-ui\"\n  }, [_c('q-movable-view', {\n    staticClass: \"movable-view-ui\",\n    attrs: {\n      \"direction\": \"all\"\n    }\n  }, [_v(\"text\")])], 1)], 1), _c('q-as-cell', {\n    attrs: {\n      \"title\": \"direction:vertical\",\n      \"subtitle\": \"只支持沿横向移动\"\n    }\n  }, [_c('q-movable-area', {\n    staticClass: \"movable-area-ui\"\n  }, [_c('q-movable-view', {\n    staticClass: \"movable-view-ui\",\n    attrs: {\n      \"direction\": \"horizontal\",\n      \"friction\": \"1\"\n    }\n  }, [_v(\"            text        \")])], 1)], 1), _c('q-as-cell', {\n    attrs: {\n      \"title\": \"direction:horizontal\",\n      \"subtitle\": \"只支持沿纵向移动\"\n    }\n  }, [_c('q-movable-area', {\n    staticClass: \"movable-area-ui\"\n  }, [_c('q-movable-view', {\n    staticClass: \"movable-view-ui\",\n    attrs: {\n      \"direction\": \"vertical\",\n      \"friction\": \"1\"\n    }\n  }, [_v(\"text\")])], 1)], 1), _c('q-as-cell', {\n    attrs: {\n      \"title\": \"direction:none\",\n      \"subtitle\": \"不可移动\"\n    }\n  }, [_c('q-movable-area', {\n    staticClass: \"movable-area-ui\"\n  }, [_c('q-movable-view', {\n    staticClass: \"movable-view-ui\",\n    attrs: {\n      \"direction\": \"none\"\n    }\n  }, [_v(\"text\")])], 1)], 1), _c('q-as-cell', {\n    attrs: {\n      \"title\": \"out-of-bounds\",\n      \"subtitle\": \"支持超过可移动区域\"\n    }\n  }, [_c('q-movable-area', {\n    staticClass: \"movable-area-ui movable-area-space\"\n  }, [_c('q-movable-view', {\n    staticClass: \"movable-view-ui\",\n    attrs: {\n      \"direction\": \"all\",\n      \"out-of-bounds\": \"true\"\n    }\n  }, [_v(\"text\")])], 1)], 1)], 1);\n};\nvar staticRenderFns = [];\nrender._withStripped = true;\nconst pageConfig = {\n  path: \"page/component/pages/movable-view/movable-view\",\n  globalComponents: {\n    \"q-as-cell\": __pageComponentInfos['asui/as-cell/as-cell']\n  },\n  jsonData: {},\n  components: {},\n  render: render,\n  type: \"page\",\n  staticRenderFns: staticRenderFns,\n  _scopeId: \"data-q-5e95ae41\",\n  asyncComponents: {},\n  placeholderComponents: {}\n};\nglobal.pageLoaded(pageConfig);\nconst cssData = __webpack_require__(/*! ./page/component/pages/movable-view/movable-view.css?type=page */ \"./page/component/pages/movable-view/movable-view.css?type=page\");\ninjectStyle(cssData.segs, cssData.sourcemap, cssData.info);//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiLi9wYWdlL2NvbXBvbmVudC9wYWdlcy9tb3ZhYmxlLXZpZXcvbW92YWJsZS12aWV3Lmh4bWwuanMiLCJtYXBwaW5ncyI6IkFBQUE7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0EiLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8vLi9wYWdlL2NvbXBvbmVudC9wYWdlcy9tb3ZhYmxlLXZpZXcvbW92YWJsZS12aWV3Lmh4bWw/YWQ2ZiJdLCJzb3VyY2VzQ29udGVudCI6WyJ2YXIgcmVuZGVyID0gZnVuY3Rpb24gKCkge1xuICB2YXIgX3ZtID0gdGhpcyxcbiAgICBfbyA9IF92bS5fbyxcbiAgICBfbiA9IF92bS5fbixcbiAgICBfcyA9IF92bS5fcyxcbiAgICBfbCA9IF92bS5fbCxcbiAgICBfdCA9IF92bS5fdCxcbiAgICBfcSA9IF92bS5fcSxcbiAgICBfaSA9IF92bS5faSxcbiAgICBfbSA9IF92bS5fbSxcbiAgICBfZiA9IF92bS5fZixcbiAgICBfayA9IF92bS5fayxcbiAgICBfYiA9IF92bS5fYixcbiAgICBfdiA9IF92bS5fdixcbiAgICBfZSA9IF92bS5fZSxcbiAgICBfdSA9IF92bS5fdSxcbiAgICBfZyA9IF92bS5fZyxcbiAgICBfZCA9IF92bS5fZCxcbiAgICBfcCA9IF92bS5fcCxcbiAgICBfYyA9IF92bS5fYyxcbiAgICAkc3R5bGUgPSBfdm0uJHN0eWxlLFxuICAgICRjbGFzcyA9IF92bS4kY2xhc3MsXG4gICAgJHNsb3RzID0gX3ZtLiRzbG90cyxcbiAgICBldmVudEhhcHBlbiA9IF92bS5ldmVudEhhcHBlbjtcbiAgcmV0dXJuIF9jKCdxLXBhZ2UnLCB7XG4gICAgYXR0cnM6IHtcbiAgICAgIFwiZGF0YS1pbnRlcm5hbC11cGRhdGUtdHJpZ2dlclwiOiBfdm0uJGRhdGFwcm9wcy5pbnRlcm5hbF9fdXBkYXRlVHJpZ2dlclxuICAgIH1cbiAgfSwgW19jKCdxLWFzLWNlbGwnLCB7XG4gICAgYXR0cnM6IHtcbiAgICAgIFwidGl0bGVcIjogXCJkaXJlY3Rpb246YWxsXCIsXG4gICAgICBcInN1YnRpdGxlXCI6IFwi5omA5pyJ5pa55ZCR5Z2H5Y+v56e75YqoXCJcbiAgICB9XG4gIH0sIFtfYygncS1tb3ZhYmxlLWFyZWEnLCB7XG4gICAgc3RhdGljQ2xhc3M6IFwibW92YWJsZS1hcmVhLXVpXCJcbiAgfSwgW19jKCdxLW1vdmFibGUtdmlldycsIHtcbiAgICBzdGF0aWNDbGFzczogXCJtb3ZhYmxlLXZpZXctdWlcIixcbiAgICBhdHRyczoge1xuICAgICAgXCJkaXJlY3Rpb25cIjogXCJhbGxcIlxuICAgIH1cbiAgfSwgW192KFwidGV4dFwiKV0pXSwgMSldLCAxKSwgX2MoJ3EtYXMtY2VsbCcsIHtcbiAgICBhdHRyczoge1xuICAgICAgXCJ0aXRsZVwiOiBcImRpcmVjdGlvbjp2ZXJ0aWNhbFwiLFxuICAgICAgXCJzdWJ0aXRsZVwiOiBcIuWPquaUr+aMgeayv+aoquWQkeenu+WKqFwiXG4gICAgfVxuICB9LCBbX2MoJ3EtbW92YWJsZS1hcmVhJywge1xuICAgIHN0YXRpY0NsYXNzOiBcIm1vdmFibGUtYXJlYS11aVwiXG4gIH0sIFtfYygncS1tb3ZhYmxlLXZpZXcnLCB7XG4gICAgc3RhdGljQ2xhc3M6IFwibW92YWJsZS12aWV3LXVpXCIsXG4gICAgYXR0cnM6IHtcbiAgICAgIFwiZGlyZWN0aW9uXCI6IFwiaG9yaXpvbnRhbFwiLFxuICAgICAgXCJmcmljdGlvblwiOiBcIjFcIlxuICAgIH1cbiAgfSwgW192KFwiICAgICAgICAgICAgdGV4dCAgICAgICAgXCIpXSldLCAxKV0sIDEpLCBfYygncS1hcy1jZWxsJywge1xuICAgIGF0dHJzOiB7XG4gICAgICBcInRpdGxlXCI6IFwiZGlyZWN0aW9uOmhvcml6b250YWxcIixcbiAgICAgIFwic3VidGl0bGVcIjogXCLlj6rmlK/mjIHmsr/nurXlkJHnp7vliqhcIlxuICAgIH1cbiAgfSwgW19jKCdxLW1vdmFibGUtYXJlYScsIHtcbiAgICBzdGF0aWNDbGFzczogXCJtb3ZhYmxlLWFyZWEtdWlcIlxuICB9LCBbX2MoJ3EtbW92YWJsZS12aWV3Jywge1xuICAgIHN0YXRpY0NsYXNzOiBcIm1vdmFibGUtdmlldy11aVwiLFxuICAgIGF0dHJzOiB7XG4gICAgICBcImRpcmVjdGlvblwiOiBcInZlcnRpY2FsXCIsXG4gICAgICBcImZyaWN0aW9uXCI6IFwiMVwiXG4gICAgfVxuICB9LCBbX3YoXCJ0ZXh0XCIpXSldLCAxKV0sIDEpLCBfYygncS1hcy1jZWxsJywge1xuICAgIGF0dHJzOiB7XG4gICAgICBcInRpdGxlXCI6IFwiZGlyZWN0aW9uOm5vbmVcIixcbiAgICAgIFwic3VidGl0bGVcIjogXCLkuI3lj6/np7vliqhcIlxuICAgIH1cbiAgfSwgW19jKCdxLW1vdmFibGUtYXJlYScsIHtcbiAgICBzdGF0aWNDbGFzczogXCJtb3ZhYmxlLWFyZWEtdWlcIlxuICB9LCBbX2MoJ3EtbW92YWJsZS12aWV3Jywge1xuICAgIHN0YXRpY0NsYXNzOiBcIm1vdmFibGUtdmlldy11aVwiLFxuICAgIGF0dHJzOiB7XG4gICAgICBcImRpcmVjdGlvblwiOiBcIm5vbmVcIlxuICAgIH1cbiAgfSwgW192KFwidGV4dFwiKV0pXSwgMSldLCAxKSwgX2MoJ3EtYXMtY2VsbCcsIHtcbiAgICBhdHRyczoge1xuICAgICAgXCJ0aXRsZVwiOiBcIm91dC1vZi1ib3VuZHNcIixcbiAgICAgIFwic3VidGl0bGVcIjogXCLmlK/mjIHotoXov4flj6/np7vliqjljLrln59cIlxuICAgIH1cbiAgfSwgW19jKCdxLW1vdmFibGUtYXJlYScsIHtcbiAgICBzdGF0aWNDbGFzczogXCJtb3ZhYmxlLWFyZWEtdWkgbW92YWJsZS1hcmVhLXNwYWNlXCJcbiAgfSwgW19jKCdxLW1vdmFibGUtdmlldycsIHtcbiAgICBzdGF0aWNDbGFzczogXCJtb3ZhYmxlLXZpZXctdWlcIixcbiAgICBhdHRyczoge1xuICAgICAgXCJkaXJlY3Rpb25cIjogXCJhbGxcIixcbiAgICAgIFwib3V0LW9mLWJvdW5kc1wiOiBcInRydWVcIlxuICAgIH1cbiAgfSwgW192KFwidGV4dFwiKV0pXSwgMSldLCAxKV0sIDEpO1xufTtcbnZhciBzdGF0aWNSZW5kZXJGbnMgPSBbXTtcbnJlbmRlci5fd2l0aFN0cmlwcGVkID0gdHJ1ZTtcbmNvbnN0IHBhZ2VDb25maWcgPSB7XG4gIHBhdGg6IFwicGFnZS9jb21wb25lbnQvcGFnZXMvbW92YWJsZS12aWV3L21vdmFibGUtdmlld1wiLFxuICBnbG9iYWxDb21wb25lbnRzOiB7XG4gICAgXCJxLWFzLWNlbGxcIjogX19wYWdlQ29tcG9uZW50SW5mb3NbJ2FzdWkvYXMtY2VsbC9hcy1jZWxsJ11cbiAgfSxcbiAganNvbkRhdGE6IHt9LFxuICBjb21wb25lbnRzOiB7fSxcbiAgcmVuZGVyOiByZW5kZXIsXG4gIHR5cGU6IFwicGFnZVwiLFxuICBzdGF0aWNSZW5kZXJGbnM6IHN0YXRpY1JlbmRlckZucyxcbiAgX3Njb3BlSWQ6IFwiZGF0YS1xLTVlOTVhZTQxXCIsXG4gIGFzeW5jQ29tcG9uZW50czoge30sXG4gIHBsYWNlaG9sZGVyQ29tcG9uZW50czoge31cbn07XG5nbG9iYWwucGFnZUxvYWRlZChwYWdlQ29uZmlnKTtcbmNvbnN0IGNzc0RhdGEgPSByZXF1aXJlKFwiL1VzZXJzL3RjMDMxMzM4L3RjQ29kZS9BU0NGX2RlbW9fMjAyNTExMTEvYXNjZi9hc2NmX3NyYy9wYWdlL2NvbXBvbmVudC9wYWdlcy9tb3ZhYmxlLXZpZXcvbW92YWJsZS12aWV3LmNzcz90eXBlPXBhZ2VcIik7XG5pbmplY3RTdHlsZShjc3NEYXRhLnNlZ3MsIGNzc0RhdGEuc291cmNlbWFwLCBjc3NEYXRhLmluZm8pOyJdLCJuYW1lcyI6W10sInNvdXJjZVJvb3QiOiIifQ==\n//# sourceURL=webpack-internal:///./page/component/pages/movable-view/movable-view.hxml\n");
+
+/***/ })
+
+/******/ 	});
+/************************************************************************/
+/******/ 	// The module cache
+/******/ 	var __webpack_module_cache__ = {};
+/******/ 	
+/******/ 	// The require function
+/******/ 	function __webpack_require__(moduleId) {
+/******/ 		// Check if module is in cache
+/******/ 		var cachedModule = __webpack_module_cache__[moduleId];
+/******/ 		if (cachedModule !== undefined) {
+/******/ 			return cachedModule.exports;
+/******/ 		}
+/******/ 		// Create a new module (and put it into the cache)
+/******/ 		var module = __webpack_module_cache__[moduleId] = {
+/******/ 			// no module.id needed
+/******/ 			// no module.loaded needed
+/******/ 			exports: {}
+/******/ 		};
+/******/ 	
+/******/ 		// Execute the module function
+/******/ 		__webpack_modules__[moduleId](module, module.exports, __webpack_require__);
+/******/ 	
+/******/ 		// Return the exports of the module
+/******/ 		return module.exports;
+/******/ 	}
+/******/ 	
+/************************************************************************/
+/******/ 	
+/******/ 	// startup
+/******/ 	// Load entry module and return exports
+/******/ 	// This entry module can't be inlined because the eval-source-map devtool is used.
+/******/ 	var __webpack_exports__ = __webpack_require__("./page/component/pages/movable-view/movable-view.hxml");
+/******/ 	
+/******/ })()
+;

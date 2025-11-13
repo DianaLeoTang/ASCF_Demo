@@ -1,0 +1,48 @@
+.container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.mask {
+  width: 100%;
+  height: 476px;
+  background: linear-gradient(#0a59f733, #F1F3F500);
+  position: fixed;
+}
+
+.navbar {
+  padding: 36px 16px 0 16px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: bold;
+  line-height: 30px;
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.scroll-area {
+  flex: 1;
+  height: 0;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  display: block;
+  margin: auto;
+  padding-top: 24px;
+}
+
+.desc {
+  font-size: 14px;
+  line-height: 19px;
+  margin: 12px 16px;
+  text-align: center;
+  color: rgba(0, 0, 0, 0.6);
+}

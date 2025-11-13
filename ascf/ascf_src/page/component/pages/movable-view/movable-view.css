@@ -1,0 +1,21 @@
+.movable-area-ui {
+  width: 200px;
+  height: 200px;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.movable-view-ui {
+  display: flex;
+  width: 50px;
+  height: 50px;
+  margin-left: 75px;
+  margin-top: 75px;
+  background-color: #0A59F7;
+  justify-content: center;
+  align-items: center;
+  -webkit-text-fill-color: white;
+}
+
+.movable-area-space{
+  margin-bottom: 24px;
+}

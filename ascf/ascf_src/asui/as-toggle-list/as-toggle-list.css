@@ -1,0 +1,43 @@
+.toggle-list {
+  padding: 4px 12px;
+}
+
+.toggle-list-item {
+  display: flex;
+  padding: 13.5px 0;
+  align-items: center;
+}
+
+.toggle-list .toggle-list-item:not(:first-child) {
+  margin-left: 24px;
+  animation: .3s ease slide-down;
+}
+
+@keyframes slide-down {
+  from {
+    transform: translateY(-50%);
+    opacity: 0.5;
+  }
+  tp {
+    transform: translateY(0);
+    opacity: 1.0;
+  }
+}
+
+.toggle-list .toggle-list-item:not(:last-child) {
+  border-bottom: .5px solid #18243133;
+}
+
+.toggle-arrow {
+  width: 24px;
+  height: 24px;
+  margin-left: auto;
+}
+
+.category-name,
+.item-name {
+  font-size: 16px;
+  line-height: 19px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.9);
+}

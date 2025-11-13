@@ -1,0 +1,29 @@
+<import src="../../../common/head.hxml"/>
+<import src="../../../common/foot.hxml"/>
+
+<view class="container">
+  <template is="head" data="{{title: '陀螺仪'}}"/>
+
+  <view class="page-body">
+    <view class="page-body-xyz">
+      <view>x: {{x}}</view>
+      <view>y: {{y}}</view>
+      <view>z: {{z}}</view>
+    </view>
+    <view class="page-section page-section_center">
+      <view class="page-body-controls">
+        <button bindtap="changeInterval">改变执行频率:{{setInterval}}</button>
+        <button bindtap="startGyroscope" disabled="{{enabled}}">开始监听</button>
+        <button bindtap="stopGyroscope" disabled="{{!enabled}}">停止监听</button>
+        <button bindtap="onGyroscopeChange" disabled="{{onenabled}}">监听事件</button>
+        <button bindtap="offGyroscopeChange" disabled="{{!onenabled}}">取消监听事件</button>
+      </view>
+    </view>
+    <view class="contentclass">执行频率说明:</view>
+    <view class="contentclass child">game:适用于更新游戏的回调频率，在 20ms/次 左右</view>
+    <view class="contentclass child">ui:适用于更新 UI 的回调频率，在 60ms/次 左右</view>
+    <view class="contentclass child">normal:普通的回调频率，在 200ms/次 左右</view>
+  </view>
+
+  <template is="foot"/>
+</view>

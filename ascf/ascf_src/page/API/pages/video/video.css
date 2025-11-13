@@ -1,0 +1,17 @@
+@import '../../../common/lib/asui.css';
+
+.con_video {
+  padding: 50rpx 33rpx 0;
+}
+.nativeVideo {
+  width: 100%;
+}
+.item {
+  margin-top: 24px;
+}
+.key {
+  line-height: 1;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.9);
+  margin-right: 8px;
+}

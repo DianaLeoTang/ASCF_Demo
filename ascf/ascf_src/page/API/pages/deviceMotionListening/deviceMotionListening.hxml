@@ -1,0 +1,20 @@
+<view class="container_directions">
+  <view class="coordinate_item">
+    <view class="coordinate_key">偏航角:</view>
+    <view class="coordinate_value">{{alpha}}<text has:if="{{alpha != ''}}">°</text></view>
+  </view>
+  <view class="coordinate_item">
+    <view class="coordinate_key">俯仰角:</view>
+    <view class="coordinate_value">{{beta}}<text has:if="{{beta != ''}}">°</text></view>
+  </view>
+  <view class="coordinate_item">
+    <view class="coordinate_key">横滚角:</view>
+    <view class="coordinate_value">{{gamma}}<text has:if="{{gamma != ''}}">°</text></view>
+  </view>
+  <view class="coordinate_switch">
+    <view class="coordinate_key">监听设备方向</view>
+    <view class="coordinate_value">
+      <switch checked="{{ isListening }}" bindchange="ListeningStatusChange" />
+    </view>
+  </view>
+</view>

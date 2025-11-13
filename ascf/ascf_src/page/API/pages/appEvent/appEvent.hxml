@@ -1,0 +1,39 @@
+<import src="../../../common/head.hxml"/>
+<import src="../../../common/foot.hxml"/>
+
+<view class="container">
+  <template is="head" data="{{title: '应用级事件'}}"/>
+
+  <view class="page-body">
+    <view>是否开启监听/触发监听事件</view>
+    <view class="btn-area">
+      <view class="viewclass">onAppshow事件{{isappShow}}：{{appShow}}</view>
+      <view class="viewclass">onAppHide事件{{isappHide}}：{{appHide}}</view>
+        <view class="viewclass">onPageNotFound事件{{isonPageNotFound}}：{{appOnPageNotFound}}</view>
+      <view class="viewclass">onError事件{{isonError}}：{{appOnError}}</view>
+    </view>
+    <view>
+      <button type="primary" size="mini" bindtap="navigateToNotFound" class="btnclass">跳转到不存在页面</button>
+      <button type="primary" size="mini" bindtap="funcNotFind" class="btnclass">调用不存在的方法</button>
+      <button type="primary" size="mini" bindtap="openone" class="btnclass">开启onAppshow监听</button>
+      <button type="primary" size="mini" bindtap="openthree" class="btnclass">关闭onAppshow监听</button>
+      <button type="primary" size="mini" bindtap="offAppShowInconsistent" class="btnclass">关闭onAppshow监听传入的回调不一致</button>
+      <button type="primary" size="mini" bindtap="offAppShowNull" class="btnclass">关闭onAppshow监听传入null</button>
+      <button type="primary" size="mini" bindtap="opentwo" class="btnclass">开启onAppHide监听</button>
+      <button type="primary" size="mini" bindtap="openfour" class="btnclass">关闭onAppHide监听</button>
+      <button type="primary" size="mini" bindtap="offAppHideInconsistent" class="btnclass">关闭onAppHide监听传入的回调不一致</button>
+      <button type="primary" size="mini" bindtap="offAppHideNull" class="btnclass">关闭onAppHide监听传入null</button>
+      <button type="primary" size="mini" bindtap="openfive" class="btnclass">开启onPageNotFound监听</button>
+      <button type="primary" size="mini" bindtap="opensix" class="btnclass">关闭onPageNotFound监听</button>
+      <button type="primary" size="mini" bindtap="offPageNotFoundInconsistent" class="btnclass">关闭onPageNotFound监听传入的回调不一致</button>
+      <button type="primary" size="mini" bindtap="offPageNotFoundNull" class="btnclass">关闭onPageNotFound监听传入null</button>
+      <button type="primary" size="mini" bindtap="openseven" class="btnclass">开启onError监听</button>
+      <button type="primary" size="mini" bindtap="openeight" class="btnclass">关闭onError监听</button>
+      <button type="primary" size="mini" bindtap="offErrorInconsistent" class="btnclass">关闭onError监听传入的回调不一致</button>
+      <button type="primary" size="mini" bindtap="offErrorNull" class="btnclass">关闭onError监听传入null</button>
+      <button type="default" bindtap="clear">清空</button>
+    </view>
+  </view>
+
+  <template is="foot"/>
+</view>

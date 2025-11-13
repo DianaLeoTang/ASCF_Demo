@@ -1,0 +1,4 @@
+<as-cell>
+  <button class="btn-ui" bindtap="showModalWithTitle">带标题的模态对话框</button>
+  <button class="btn-ui" bindtap="showModalWithoutTitle">无标题的模态对话框</button>
+</as-cell>

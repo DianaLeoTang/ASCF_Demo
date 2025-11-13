@@ -1,0 +1,8 @@
+<as-cell title="选中的值：{{eventData}}">
+  <radio-group bindchange="radioChange">
+    <label class="label" has:for="{{items}}" has:key="{{item.value}}">
+      <radio value="{{item.value}}" checked="{{item.checked}}" disabled="{{item.isdisabled}}" />
+      <view class="radio_label">{{item.name}}</view>
+    </label>
+  </radio-group>
+</as-cell>

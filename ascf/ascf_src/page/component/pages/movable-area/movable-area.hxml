@@ -1,0 +1,44 @@
+<view class="container">
+  <view class="page-body">
+  <!--scale-area传入合法值“true”-->
+    <view class="page-section">
+      <view class="page-section-title first">scale-area传入合法值“true"</view>
+      <view class="page-section-title first">预期：将缩放手势生效区域修改为整个movable-area</view>
+        <movable-area scale-area="{{true}}">
+          <movable-view direction="all" scale="{{true}}">text</movable-view>
+        </movable-area>
+    </view>
+    <!--scale-area传入合法值“true”-->
+    <view class="page-section">
+      <view class="page-section-title first">scale-area传入合法值“false"</view>
+      <view class="page-section-title first">预期：缩放手势生效区域只在movable-view中</view>
+        <movable-area scale-area="{{false}}">
+          <movable-view direction="all" scale="{{true}}">text</movable-view>
+        </movable-area>
+    </view>
+    <!--scale-area传入合法值“true”-->
+    <view class="page-section">
+      <view class="page-section-title first">scale-area传入非法值“ws"</view>
+      <view class="page-section-title first">预期：缩放手势生效区域只在movable-view中</view>
+        <movable-area scale-area="{{ws}}">
+          <movable-view direction="all" scale="{{true}}">text</movable-view>
+        </movable-area>
+    </view>
+    <!--scale-area传入合法值“true”-->
+    <view class="page-section">
+      <view class="page-section-title first">scale-area不设置</view>
+      <view class="page-section-title first">预期：缩放手势生效区域只在movable-view中</view>
+        <movable-area>
+          <movable-view direction="all" scale="{{true}}">text</movable-view>
+        </movable-area>
+    </view>
+    <!--scale-area传入合法值“true”-->
+    <view class="page-section">
+      <view class="page-section-title first">scale-area设置但不传入值</view>
+      <view class="page-section-title first">预期：将缩放手势生效区域修改为整个movable-area</view>
+        <movable-area scale-area>
+          <movable-view direction="all" scale="{{true}}">text</movable-view>
+        </movable-area>
+    </view>
+  </view>
+</view>

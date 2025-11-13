@@ -1,0 +1,7 @@
+<view class="container_x">
+  <view class="page_con">
+    <view class="result">是否可用：<text class="value">{{canIUse}}</text></view>
+    <input type="text" class="page_input" bindinput="valueChange" placeholder="在此输入API或组件,例:image.src" />
+  </view>
+  <button type="primary" class="vertical_center" bindtap="canIuse">判断组件及属性或api是否可用</button>
+</view>

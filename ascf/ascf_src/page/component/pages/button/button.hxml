@@ -1,0 +1,11 @@
+<as-cell>
+  <view class="minibtn-ui">
+    <button type="primary" size="mini">mini</button>
+  </view>
+  <button class="btn-ui" type="primary">主要操作按钮</button>
+  <button class="btn-ui" type="default">次要操作按钮</button>
+  <button class="btn-ui" type="warn">警告按钮</button>
+  <button class="btn-ui" type="default" plain="true">描边按钮</button>
+  <button class="btn-ui" type="default" disabled="true">禁用按钮</button>
+  <button class="btn-ui" type="default" loading="true">loading按钮</button>
+</as-cell>

@@ -1,0 +1,30 @@
+.switch_item{
+  display: flex;
+  line-height: 1;
+  align-items: center;
+}
+.switch_key{
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.6);
+  margin-right: 8px;
+  margin-left: 12px;
+}
+.tips_key{
+  line-height: 1;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.6);
+  margin-top: 24px; 
+  margin-bottom: 8px;
+  margin-left: 12px;
+}
+.tips_value{
+  width: auto;
+  height: 46px;
+  background: rgba(0, 0, 0, 0.05);
+  margin-bottom: 24px;
+  padding-left: 12px;
+  border-radius: 8px;
+}
+.btn_item{
+  margin-bottom: 12px;
+}

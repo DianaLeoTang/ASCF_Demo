@@ -1,0 +1,9 @@
+<as-cell>
+  <input class="input-ui" type="number" placeholder="输入拉起数字键盘" />
+  <input class="input-ui" type="text" placeholder="输入拉起文本键盘" />
+  <input class="input-ui" password="{{true}}" placeholder="输入密码" />
+  <input class="input-ui" type="text" confirm-type="send" placeholder="输入时右下角为发送" />
+  <input class="input-ui" type="text" confirm-type="search" placeholder="右下角按钮为搜索" />
+  <input class="input-ui" type="text" confirm-type="next" placeholder="右下角按钮为下一步" />
+  <input class="input-ui" type="text" confirm-type="done" placeholder="右下角按钮为完成" />
+</as-cell>

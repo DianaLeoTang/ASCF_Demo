@@ -1,0 +1,4 @@
+<as-cell>
+  <button class="btn-ui" bindtap="showLoading">显示loading提示框</button>
+  <button class="btn-ui" bindtap="hideLoading">关闭loading提示框</button>
+</as-cell>

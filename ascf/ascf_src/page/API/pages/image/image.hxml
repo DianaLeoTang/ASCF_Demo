@@ -1,0 +1,17 @@
+<view class="con_image">
+  <image class="imageclass" src="{{imageSrc}}" mode="widthFix" />
+  <button bindtap="saveImageToPhotosAlbum" type="primary">保存图片</button>
+  <button bindtap="chooseImage" type="primary" class="preview">预览图片</button>
+  <view class="item">
+    <view class="key">文件地址:</view>
+    <view class="value">{{imageInfo.path}}</view>
+  </view>
+  <view class="item">
+    <view class="key">高度:</view>
+    <view class="value">{{imageInfo.height}}</view>
+  </view>
+  <view class="item">
+    <view class="key">宽度:</view>
+    <view class="value">{{imageInfo.width}}</view>
+  </view>
+</view>

@@ -1,0 +1,17 @@
+<view class="container_x">
+  <view class="vertical_center">
+    <view class="page_title">
+      <view class="tit">输入消息</view>
+      <input type="text" class="page_input" bindinput="messageChange"/>
+    </view>
+    <view class="item">
+      <view class="key">
+        WebSocket状态:
+      </view>
+      <view class="value">
+        <switch checked="{{status}}" bindchange="statusChange"/>
+      </view>
+    </view>
+    <button type="primary" bind:tap="sendMessage" disabled="{{ message == '' || status == false }}">发送消息</button>
+  </view>
+</view>

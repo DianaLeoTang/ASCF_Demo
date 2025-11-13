@@ -1,0 +1,3 @@
+<view class="container_x">
+  <button type="primary" class="vertical_center" bind:tap="openSetting">打开设置界面</button>
+</view>

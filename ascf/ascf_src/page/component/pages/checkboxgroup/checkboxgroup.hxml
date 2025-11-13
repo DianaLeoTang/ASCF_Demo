@@ -1,0 +1,26 @@
+<import src="../../../common/head.hxml"/>
+<import src="../../../common/foot.hxml"/>
+
+<view class="container">
+<scroll-view class="myScoll" scroll-y="true" scroll-x="true">
+  <template is="head" data="{{title: 'checkboxgroup'}}"/>
+
+  <view class="page-body">
+    <view class="page-section">
+      <view class="asui-cells asui-cells_after-title">
+        <checkbox-group bindchange="checkboxChange">
+          <label class="asui-cell asui-check__label" has:for="{{items}}" has:key="{{item.value}}">
+            <view class="asui-cell__hd">
+              <checkbox value="{{item.value}}" checked="{{item.checked}}"/>
+            </view>
+            <view class="asui-cell__bd">{{item.name}}</view>
+          </label>
+        </checkbox-group>
+      </view>
+      <view class="page-section-title">选中项发生改变时触发事件:</view>
+      <view class="page-section-title">{{changeDataValue}}</view>
+    </view>
+   </view>
+  <template is="foot"/>
+   </scroll-view>
+</view>

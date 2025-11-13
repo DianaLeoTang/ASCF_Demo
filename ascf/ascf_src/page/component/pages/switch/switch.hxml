@@ -1,0 +1,10 @@
+<as-cell title="当前状态：{{isChecked?`开启`:`关闭`}}">
+  <view class="switch-box">
+      <view class="switch-label">状态</view>
+      <switch checked="{{isChecked}}" disabled="{{isDisabled}}" bindchange="switch1Change" />
+    </view>
+    <view class="switch-box">
+      <view class="switch-label" bindchange="switch2Change">禁用Switch</view>
+      <switch bindchange="switch2Change" />
+    </view>
+</as-cell>

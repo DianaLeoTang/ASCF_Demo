@@ -1,0 +1,27 @@
+<as-cell title="direction:all" subtitle="所有方向均可移动">
+    <movable-area class="movable-area-ui">
+        <movable-view direction="all" class="movable-view-ui">text</movable-view>
+    </movable-area>
+</as-cell>
+<as-cell title="direction:vertical" subtitle="只支持沿横向移动">
+    <movable-area class="movable-area-ui">
+        <movable-view direction="horizontal" friction="1" class="movable-view-ui">
+            text
+        </movable-view>
+    </movable-area>
+</as-cell>
+<as-cell title="direction:horizontal" subtitle="只支持沿纵向移动">
+    <movable-area class="movable-area-ui">
+        <movable-view direction="vertical" friction="1" class="movable-view-ui">text</movable-view>
+    </movable-area>
+</as-cell>
+<as-cell title="direction:none" subtitle="不可移动">
+    <movable-area class="movable-area-ui">
+        <movable-view direction="none" class="movable-view-ui">text</movable-view>
+    </movable-area>
+</as-cell>
+<as-cell title="out-of-bounds" subtitle="支持超过可移动区域">
+    <movable-area class="movable-area-ui movable-area-space">
+        <movable-view direction="all" out-of-bounds class="movable-view-ui">text</movable-view>
+    </movable-area>
+</as-cell>

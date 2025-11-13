@@ -1,0 +1,7 @@
+<as-container title="{{title}}" logo="{{logo}}" desc="{{desc}}">
+  <view class="category-list">
+    <view class="card" has:for="{{route}}" has:for-item="item">
+      <as-toggle-list category="{{item.category}}" list="{{item.list}}" />
+    </view>
+  </view>
+</as-container>

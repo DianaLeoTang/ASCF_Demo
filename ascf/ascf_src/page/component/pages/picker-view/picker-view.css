@@ -1,0 +1,9 @@
+.picker-view-ui {
+    width: 100%;
+    height: 300px;
+}
+
+.picker-view-column-ui {
+    line-height: 50px;
+    text-align: center;
+}

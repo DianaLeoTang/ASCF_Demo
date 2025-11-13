@@ -1,0 +1,14 @@
+.text-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: right;
+  line-height: 2em;
+  height: 200px;
+  border: 1px solid rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+}
+
+.btn-ui {
+  justify-content: center;
+}

@@ -1,0 +1,14 @@
+<import src="../../../common/head.hxml"/>
+<import src="../../../common/foot.hxml"/>
+
+<view class="container">
+  <template is="head" data="{{title: 'video'}}"/>
+  <view class="page-body">
+    <view class="page-section">
+      <view class="btn-area">
+        <button bindtap="ToOnlyVideo" type="primary" size="mini" class="btnclass">单video页面验证</button>
+        <button bindtap="ToMoreVideo" type="primary" size="mini" class="btnclass">多video页面验证</button>
+      </view>
+    </view>
+  </view>
+</view>

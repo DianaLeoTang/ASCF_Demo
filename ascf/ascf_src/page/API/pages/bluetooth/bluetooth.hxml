@@ -1,0 +1,18 @@
+<view class="con">
+  <view class="status">
+    <view class="key">蓝牙状态:</view>
+    <view class="value">{{available ? '已启用' : '未启用'}}</view>
+  </view>
+  <view class="list" has:if="{{devices.length != 0}}">
+    <view class="item" has:for="{{devices}}" data-deviceId="{{item.deviceId}}" bindtap="createBLEConnection">
+      <view class="mes">
+        <view class="name">
+          {{item.name}}
+        </view>
+      </view>
+      <view class="signal">
+        <image src="../../../../image/toggle_arrow_right.svg" />
+      </view>
+    </view>
+  </view>
+</view>

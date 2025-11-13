@@ -1,0 +1,19 @@
+<import src="../../../common/head.hxml"/>
+<import src="../../../common/foot.hxml"/>
+
+<view class="container">
+     <view class="page-body">
+        <button type="primary" bindtap="setNavigationBarTitle">设置标题</button>
+        <button type="primary" bindtap="setNavigationBarColor">设置颜色</button>
+        <button type="primary" bindtap="startPullDownRefresh">下拉刷新</button>
+        <button type="primary" bindtap="stopPullDownRefresh">停止刷新</button>
+        <button type="primary" bindtap="chooseMedia">选择图片或视频</button>
+        <button type="primary" bindtap="chooseMedia1">单选视频</button>
+        <button type="primary" bindtap="chooseMedia2">单选图片</button>
+        <button type="primary" bindtap="chooseMedia3">相册图片</button>
+        <button type="primary" bindtap="chooseMedia4">相册视频</button>
+        <button type="primary" bindtap="chooseMedia5">拍摄照片</button>
+        <button type="primary" bindtap="chooseMedia6">拍摄视频</button>
+
+      </view>
+</view>

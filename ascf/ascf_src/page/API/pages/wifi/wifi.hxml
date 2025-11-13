@@ -1,0 +1,32 @@
+<hjs module="tool">
+  var getSignal = function (p) {
+    if (p > 0 && p <= 0.1) {
+      return '../../image/wifi_1.png'
+    } else if (p > 0.1 && p <= 0.2) {
+      return '../../image/wifi_2.png'
+    } else if (p > 0.2 && p <= 0.3) {
+      return '../../image/wifi_3.png'
+    } else if (p > 0.3 && p <= 1) {
+      return '../../image/wifi_4.png'
+    }
+  }
+  module.exports.getSignal = getSignal;
+</hjs>
+<view class="wifi_con">
+  <view class="wifi_list" has:if="{{wifiList.length}}" >
+    <view class="item" has:for="{{wifiList}}" data-ssid="{{item.SSID}}" >
+      <view class="mes">
+        <view class="name">
+          {{item.SSID}}
+        </view>
+        <view class="stasus">
+          <text has:if="{{item.secure}}">安全网络</text>
+          <text has:else>不安全网络</text>
+        </view>
+      </view>
+      <view class="signal">
+        <image src="{{tool.getSignal(item.signalStrength)}}" />
+      </view>
+    </view>
+  </view>
+</view>

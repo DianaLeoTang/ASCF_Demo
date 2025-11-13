@@ -1,0 +1,15 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "ASCF_demo_20251111"
+    },
+    {
+      "name": "empty",
+      "value": "",
+      "attr": {
+        "priority": "LT"
+      }
+    }
+  ]
+}

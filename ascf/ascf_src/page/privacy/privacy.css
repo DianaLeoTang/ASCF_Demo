@@ -1,0 +1,255 @@
+/* 隐私协议页面样式 */
+.privacy-container {
+  width: 100%;
+  height: 100vh;
+  background-color: #F5F5F5;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0;
+}
+
+.privacy-dialog {
+  width: 100%;
+  background-color: #FFFFFF;
+  border-radius: 20px 20px 0 0;
+  padding: 40px 24px 32px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 头部区域 */
+.privacy-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.icon-wrapper {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin-bottom: 16px;
+}
+
+/* 麦克风图标 */
+.microphone-icon {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto;
+}
+
+.mic-body {
+  width: 40px;
+  height: 50px;
+  background-color: #8B5CF6;
+  border-radius: 20px 20px 4px 4px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.mic-body::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 8px;
+  background-color: #8B5CF6;
+  border-radius: 4px;
+}
+
+/* 声波效果 */
+.sound-wave {
+  position: absolute;
+  border: 2px solid #8B5CF6;
+  border-radius: 50%;
+  opacity: 0.6;
+}
+
+.wave1 {
+  width: 60px;
+  height: 60px;
+  top: 10px;
+  left: 10px;
+  animation: pulse 2s infinite;
+}
+
+.wave2 {
+  width: 80px;
+  height: 80px;
+  top: 0;
+  left: 0;
+  animation: pulse 2s infinite 0.3s;
+}
+
+.wave3 {
+  width: 100px;
+  height: 100px;
+  top: -10px;
+  left: -10px;
+  animation: pulse 2s infinite 0.6s;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.3;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+}
+
+/* 圆点装饰 */
+.icon-dots {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  top: 0;
+  left: 0;
+}
+
+.dot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: #8B5CF6;
+  border-radius: 50%;
+  opacity: 0.4;
+}
+
+.dot:nth-child(1) {
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.dot:nth-child(2) {
+  top: 30px;
+  right: 20px;
+}
+
+.dot:nth-child(3) {
+  bottom: 30px;
+  right: 20px;
+}
+
+.dot:nth-child(4) {
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.dot:nth-child(5) {
+  bottom: 30px;
+  left: 20px;
+}
+
+.dot:nth-child(6) {
+  top: 30px;
+  left: 20px;
+}
+
+/* 应用标题 */
+.app-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 12px;
+}
+
+/* 隐私图标 */
+.privacy-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shield-icon {
+  width: 24px;
+  height: 24px;
+  background-color: #0A59F7;
+  border-radius: 50%;
+  position: relative;
+}
+
+.shield-icon::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 14px;
+  background-color: #FFFFFF;
+  clip-path: polygon(50% 0%, 0% 20%, 0% 60%, 50% 100%, 100% 60%, 100% 20%);
+}
+
+/* 内容区域 */
+.privacy-content {
+  width: 100%;
+  margin-bottom: 32px;
+}
+
+.privacy-text {
+  font-size: 14px;
+  line-height: 22px;
+  color: #666666;
+  text-align: left;
+}
+
+.link-text {
+  color: #0A59F7;
+  text-decoration: underline;
+}
+
+/* 操作按钮区域 */
+.privacy-actions {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+}
+
+.cancel-btn {
+  flex: 1;
+  height: 48px;
+  background-color: #F1F3F5;
+  color: #000000;
+  border-radius: 24px;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.agree-btn {
+  flex: 1;
+  height: 48px;
+  background-color: #0A59F7;
+  color: #FFFFFF;
+  border-radius: 24px;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.cancel-btn:active {
+  background-color: #E5E7E9;
+}
+
+.agree-btn:active {
+  background-color: #0848D6;
+}
+

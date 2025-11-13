@@ -1,0 +1,3 @@
+<as-cell>
+  <progress percent="100" show-info="{{true}}" duration=1000 stroke-width=4 active />
+</as-cell>

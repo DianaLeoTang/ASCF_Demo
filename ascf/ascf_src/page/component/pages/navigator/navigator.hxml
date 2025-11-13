@@ -1,0 +1,11 @@
+<as-cell>
+  <navigator url="navigate/navigate" open-type="navigate">
+    <view class="navigator-text">保留当前页面,跳转到新页面</view>
+  </navigator>
+  <navigator url="redirect/redirect" open-type="redirect">
+    <view class="navigator-text">关闭当前页面,跳转到新页面</view>
+  </navigator>
+  <navigator url="/page/API/index" open-type="switchTab">
+    <view class="navigator-text">跳转到tabBar页面</view>
+  </navigator>
+</as-cell>

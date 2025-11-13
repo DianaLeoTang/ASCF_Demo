@@ -1,0 +1,19 @@
+.video {
+  width: 100%;
+}
+
+.switch-box {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+  margin-left: 16px;
+}
+
+.switch-label {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.switch-ui {
+  margin-right: 10px;
+}

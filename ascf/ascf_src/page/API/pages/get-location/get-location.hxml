@@ -1,0 +1,10 @@
+<view class="container_x">
+  <view class="page-section">
+    <view class="{{hasLocation ? '' : 'margin'}} key_text">当前位置经纬度</view>
+    <view>
+      <view has:if="{{hasLocation}}" class="value_text">E: {{location.longitude}}°</view>
+      <view has:if="{{hasLocation}}" class="value_text">N: {{location.latitude}}°</view>
+    </view>
+  </view>
+  <button type="primary" class="vertical_center" bindtap="getLocation">获取位置</button>
+</view>

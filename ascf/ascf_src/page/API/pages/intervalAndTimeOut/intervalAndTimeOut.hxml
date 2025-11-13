@@ -1,0 +1,10 @@
+<view>这是一个数字初始值是1，现在是:{{value1}}</view>
+<view>setInterval回调函数里的参数1：{{param1}}参数2：{{param2}}</view>
+<button type="primary" bindtap="setInterval1">setInterval让上面这个值每1000ms加一</button>
+<button type="primary" bindtap="clearInterval">clearInterval取消这个定时器</button>
+
+
+<view>这是一个数字初始值是100，现在是:{{value2}}</view>
+<view>setTimeout回调函数里的参数1：{{param11}}参数2：{{param22}}</view>
+<button type="primary" bindtap="setTimeout">setTimeout让上面这个值3000ms后加一</button>
+<button type="primary" bindtap="clearTimeout">clearTimeout取消这个定时器</button>

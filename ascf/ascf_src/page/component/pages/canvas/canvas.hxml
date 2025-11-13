@@ -1,0 +1,5 @@
+<as-cell>
+    <canvas canvas-id="myCanvas" class="canvas" type="2d"></canvas>
+    <button class="btn-ui" type="primary" bindtap="drawRectangle">点击在画布绘制矩形</button>
+    <button class="btn-ui" type="primary" bindtap="canvasToTempFilePath">点击保存至相册</button>
+</as-cell>

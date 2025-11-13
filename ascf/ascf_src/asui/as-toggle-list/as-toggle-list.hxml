@@ -1,0 +1,19 @@
+<view class="toggle-list">
+  <!-- 第一行: 分类 -->
+  <view class="toggle-list-item" bind:tap="onCategoryTap">
+    <text class="category-name">{{category}}</text>
+    <block has:if="{{isToggle}}">
+      <image class="toggle-arrow" src="/image/toggle_arrow_up.svg"></image>
+    </block>
+    <block has:else>
+      <image class="toggle-arrow" src="/image/toggle_arrow_down.svg"></image>
+    </block>
+  </view>
+  <!-- 剩下行: 子项 -->
+  <block has:if="{{isToggle}}">
+    <view class="toggle-list-item" bind:tap="onItemTap" data-url="{{item.url}}" has:for="{{list}}" has:for-item="item">
+      <text class="item-name">{{item.name}}</text>
+      <image class="toggle-arrow" src="/image/toggle_arrow_right.svg" />
+    </view>
+  </block>
+</view>

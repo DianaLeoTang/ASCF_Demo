@@ -1,0 +1,53 @@
+<view class="container">
+  <view class="page-body">
+    <view class="page-section">
+      <form bindsubmit="openLocation">
+        <view class="asui-cells asui-cells_after-title">
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">姓名</view>
+            </view>
+            <view class="asui-cell__bd">
+              <input class="asui-input" bindinput="bindFirstName" type="text" />
+            </view>
+          </view>
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">手机号</view>
+            </view>
+            <view class="asui-cell__bd">
+              <input class="asui-input" bindinput="bindMobilePhoneNumber" type="text" />
+            </view>
+          </view>
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">备注</view>
+            </view>
+            <view class="asui-cell__bd">
+              <input class="asui-input" type="text" bindinput="bindRemark" />
+            </view>
+          </view>
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">工作电话</view>
+            </view>
+            <view class="asui-cell__bd">
+              <input class="asui-input" type="text" bindinput="bindWorkPhoneNumber" />
+            </view>
+          </view>
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">电子邮箱</view>
+            </view>
+            <view class="asui-cell__bd">
+              <input class="asui-input" type="text" bindinput="bindEmail" />
+            </view>
+          </view>
+        </view>
+        <view class="btn-area">
+          <button type="primary" bindtap="submit" disabled="{{value.firstName == ''}}">添加联系人</button>
+        </view>
+      </form>
+    </view>
+  </view>
+</view>

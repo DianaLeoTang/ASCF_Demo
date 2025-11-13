@@ -1,0 +1,7 @@
+<as-cell>
+  <video class="video" src="{{videoSrc}}" id="myVideo" object-fit="contain" controls="{{controls}}" loop="{{loop}}" bindplay="onPlay" bindpause="onPause" bindended="onEnded" />
+</as-cell>
+<view class="switch-box">
+  <view class="switch-label">循环播放</view>
+  <switch class="switch-ui" checked="{{loop}}" bindchange="loopSwitchChange" />
+</view>

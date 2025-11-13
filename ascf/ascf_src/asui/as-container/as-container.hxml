@@ -1,0 +1,11 @@
+<view class="container">
+  <view class="mask"></view>
+  <view class="navbar">
+    <text class="title">{{title}}</text>
+  </view>
+  <scroll-view class="scroll-area" scroll-y>
+    <image has:if="{{!isSetTabBarPage}}" class="logo" src="{{logo}}" alt="{{title}}" />
+    <view has:if="{{!isSetTabBarPage}}" class="desc">{{desc}}</view>
+    <slot></slot>
+  </scroll-view>
+</view>

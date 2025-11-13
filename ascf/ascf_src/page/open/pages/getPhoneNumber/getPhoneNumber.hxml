@@ -1,0 +1,4 @@
+<view class="container_x">
+  <button type="primary" open-type="getPhoneNumber" class="vertical_center"
+    bindgetphonenumber="getPhoneNumber">点击获取手机号</button>
+</view>

@@ -1,0 +1,13 @@
+<as-cell title="点击上传图片">
+  <view class="image-box">
+    <block has:if="{{imageSrc}}">
+      <image src="{{imageSrc}}" class="image" mode="aspectFit"></image>
+    </block>
+    <block has:else>
+      <view class="image-plus image-plus-nb" bindtap="chooseImage">
+        <view class="image-plus-horizontal"></view>
+        <view class="image-plus-vertical"></view>
+      </view>
+    </block>
+  </view>
+</as-cell>

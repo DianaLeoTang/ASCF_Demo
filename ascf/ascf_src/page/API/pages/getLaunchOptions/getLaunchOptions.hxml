@@ -1,0 +1,24 @@
+<import src="../../../common/head.hxml"/>
+<import src="../../../common/foot.hxml"/>
+
+<view class="container">
+  <template is="head" data="{{title: '生命周期'}}"/>
+
+  <view class="page-body">
+    <view class="btn-area">获取快应用启动时的参数</view>
+    <view class="btn-area">
+      <view>启动参数：{{lanunchOptions}}</view>
+      <button type="default" bindtap="getLaunchOptionsSync">获取启动参数</button>
+    </view>
+  </view>
+  <view class="footclass">
+    <view>返回参数：</view>
+    <view class="innerclass">path-启动快应用页面的路径;</view>
+    <view class="innerclass">query-启动快应用页面的参数; </view>
+    <view class="innerclass">referrerInfo-来源信息:</view>
+    <view class="innerclass1">packageName-来源快应用的包名；</view>
+    <view class="innerclass1">extraData-来源快应用传过来的参数。</view>
+  </view>
+
+  <template is="foot"/>
+</view>

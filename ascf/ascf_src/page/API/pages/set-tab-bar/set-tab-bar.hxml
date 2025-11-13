@@ -1,0 +1,17 @@
+<view>
+  <view class="switch_item">
+    <view class="switch_key">显示TabBar</view>
+    <switch checked="{{ isShowTab }}" bindchange="showTabChange" />
+  </view>
+  <view class="tips_item">
+    <view class="tips_key">提示文本</view>
+    <input type="text" class="tips_value" bindinput="textChange" />
+  </view>
+  <view>
+    <button class="btn_item" bind:tap="addTips">
+      点击添加提示到Tab
+    </button>
+    <button class="btn_item" bind:tap="removeTips">点击从Tab删除提示</button>
+    <button type="primary" class="btn_item" bind:tap="navigateBack">点击返回接口页</button>
+  </view>
+</view>

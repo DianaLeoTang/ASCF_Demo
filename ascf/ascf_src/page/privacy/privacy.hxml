@@ -1,0 +1,44 @@
+<view class="privacy-container">
+  <view class="privacy-dialog">
+    <!-- 图标和标题 -->
+    <view class="privacy-header">
+      <view class="icon-wrapper">
+        <view class="microphone-icon">
+          <view class="mic-body"></view>
+          <view class="sound-wave wave1"></view>
+          <view class="sound-wave wave2"></view>
+          <view class="sound-wave wave3"></view>
+        </view>
+        <view class="icon-dots">
+          <view class="dot"></view>
+          <view class="dot"></view>
+          <view class="dot"></view>
+          <view class="dot"></view>
+          <view class="dot"></view>
+          <view class="dot"></view>
+        </view>
+      </view>
+      <text class="app-title">播客</text>
+      <view class="privacy-icon">
+        <view class="shield-icon"></view>
+      </view>
+    </view>
+
+    <!-- 协议文本 -->
+    <view class="privacy-content">
+      <text class="privacy-text">
+        您可通过
+        <text class="link-text" bindtap="handlePrivacyStatement">关于播客与隐私的声明</text>、
+        <text class="link-text" bindtap="handleTermsOfService">用户服务条款与条件</text>
+        了解我们为您提供的服务及个人信息处理范围、处理目的和方式等详细信息。点击"同意"，即表示您知悉并同意我们向我们提供本服务。
+      </text>
+    </view>
+
+    <!-- 操作按钮 -->
+    <view class="privacy-actions">
+      <button class="cancel-btn" bindtap="handleCancel">取消</button>
+      <button class="agree-btn" bindtap="handleAgree">同意</button>
+    </view>
+  </view>
+</view>
+

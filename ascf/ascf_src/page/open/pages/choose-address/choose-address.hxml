@@ -1,0 +1,61 @@
+<view class="container">
+  <form>
+    <view class="page-section">
+      <view class="asui-cells asui-cells_after-title">
+        <view class="asui-cell asui-cell_input">
+          <view class="asui-cell__hd">
+            <view class="asui-label">收货人姓名</view>
+          </view>
+          <view class="asui-cell__bd">
+            {{ addressInfo.userName }}
+          </view>
+        </view>
+        <view class="asui-cell asui-cell_input region">
+          <view class="asui-cell__hd">
+            <view class="asui-label">地区</view>
+          </view>
+          <view class="asui-cell__bd">
+            {{ addressInfo.provinceName }}
+            {{ addressInfo.cityName }}
+            {{ addressInfo.countyName }}
+          </view>
+        </view>
+
+
+        <view class="asui-cell asui-cell_input detail">
+          <view class="asui-cell__hd">
+            <view class="asui-label">收货地址</view>
+          </view>
+          <view class="asui-cell__bd">
+            {{ addressInfo.detailInfo }}
+          </view>
+        </view>
+
+        <view class="asui-cell asui-cell_input">
+          <view class="asui-cell__hd">
+            <view class="asui-label">国家码</view>
+          </view>
+          <view class="asui-cell__bd">
+            {{ addressInfo.nationalCode }}
+          </view>
+        </view>
+
+        <view class="asui-cell asui-cell_input">
+          <view class="asui-cell__hd">
+            <view class="asui-label">手机号码</view>
+          </view>
+          <view class="asui-cell__bd">
+            {{ addressInfo.telNumber }}
+          </view>
+        </view>
+
+      </view>
+    </view>
+  </form>
+
+  <view class="page-body">
+    <view class="btn-area">
+      <button type="primary" bindtap="chooseAddress">获取收货地址</button>
+    </view>
+  </view>
+</view>

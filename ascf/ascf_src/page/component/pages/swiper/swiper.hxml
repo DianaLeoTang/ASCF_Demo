@@ -1,0 +1,21 @@
+<as-cell>
+  <swiper indicator-dots="{{indicatorDots}}" autoplay="{{autoplay}}" interval="{{interval}}" duration="{{duration}}" current="{{current}}" vertical="{{vertical}}">
+    <block has:for="{{background}}" has:key="*this">
+      <swiper-item>
+        <view class="swiper-item {{item}}"></view>
+      </swiper-item>
+    </block>
+  </swiper>
+</as-cell>
+<view class="switch-box switch-box-space">
+  <view class="switch-label">指示点</view>
+  <switch checked="{{indicatorDots}}" bindchange="changeIndicatorDots" />
+</view>
+<view class="switch-box">
+  <view class="switch-label">自动播放</view>
+  <switch checked="{{autoplay}}" bindchange="changeAutoplay" />
+</view>
+<view class="switch-box">
+  <view class="switch-label">纵向</view>
+  <switch checked="{{vertical}}" bindchange="changeVertical" />
+</view>

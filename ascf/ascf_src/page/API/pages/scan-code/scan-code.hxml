@@ -1,0 +1,9 @@
+<view class="container_x">
+  <view class="page_title">
+    <view class="tit">扫码结果:</view>
+    <view class="result">
+      <view class="res"><text user-select="true">{{res}}</text></view>
+    </view>
+  </view>
+  <button type="primary" class="vertical_center" bind:tap="scanCode">点击开始扫码</button>
+</view>

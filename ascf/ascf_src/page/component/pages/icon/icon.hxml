@@ -1,0 +1,120 @@
+<as-cell title="设置icon大小：{{eventData}}">
+  <radio-group class="radio-box" bindchange="radioChange">
+    <label class="label-ui" has:for="{{items}}" has:key="{{item.value}}">
+      <radio value="{{item.value}}" checked="{{item.checked}}" />
+      <text>{{item.name}}</text>
+    </label>
+  </radio-group>
+  <view class="icon-box">
+    <icon type="success" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">success</view>
+      <view class="icon-box-desc">用于表示操作顺利完成</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="success_circle" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">success_circle</view>
+      <view class="icon-box-desc">用于表示操作顺利完成</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="success_no_circle" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">success_no_circle</view>
+      <view class="icon-box-desc">用于多选控件中，表示已选择该项目</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="safe_success" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">safe_success</view>
+      <view class="icon-box-desc">安全相关的操作已经成功完成</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="safe_warn" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">safe_warn</view>
+      <view class="icon-box-desc">安全操作相关的告警</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="info" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">info</view>
+      <view class="icon-box-desc">用于表示信息提示；也常用于缺乏条件的操作拦截，提示用户所需信息</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="info_circle" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">info_circle</view>
+      <view class="icon-box-desc">用于在表单中，表示有信息提示</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="warn" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">warn</view>
+      <view class="icon-box-desc">强烈警告,用户表示操作后将引起一定后果的情况；也用于表示由于系统原因而造成的负向结果</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="warn" color="#C9C9C9" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">warn,设置color</view>
+      <view class="icon-box-desc">普通告警,用户表示操作后将引起一定后果的情况；也用于表示由于系统原因而造成的负向结果</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="waiting" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">waiting</view>
+      <view class="icon-box-desc">用于表示等待，告知用户结果需等待</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="waiting_circle" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">waiting_circle</view>
+      <view class="icon-box-desc">用于表示等待，告知用户结果需等待</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="circle" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">circle</view>
+      <view class="icon-box-desc">用于多选控件中，表示该项目可被选择，但还未选择</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="cancel" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">cancel</view>
+      <view class="icon-box-desc">用于在表单中，表示关闭或停止</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="download" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">download</view>
+      <view class="icon-box-desc">用于表示可下载</view>
+    </view>
+  </view>
+  <view class="icon-box">
+    <icon type="search" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">search</view>
+      <view class="icon-box-desc">用于搜索控件中，表示可搜索</view>
+    </view>
+  </view>
+  <view class="icon-box icon-box-space">
+    <icon type="clear" size="{{eventData}}"></icon>
+    <view class="icon-box-ctn">
+      <view class="icon-box-title">clear</view>
+      <view class="icon-box-desc">清除或取消操作</view>
+    </view>
+  </view>
+</as-cell>

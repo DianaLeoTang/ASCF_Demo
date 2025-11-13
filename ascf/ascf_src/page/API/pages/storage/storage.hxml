@@ -1,0 +1,15 @@
+<as-cell>
+  <view class="view-ui">
+    <text class="text-ui">key</text>
+    <input id="input1" type="text" class="input-ui" bindinput="bindKeyInput" />
+  </view>
+  <view class="view-ui">
+    <text class="text-ui">value</text>
+    <input id="input2" type="text" class="input-ui" bindinput="bindKeyInput" />
+  </view>
+  <button bindtap="setStorageSync">存储数据</button>
+  <button bindtap="getStorageSync">读取数据</button>
+  <button bindtap="getStorageInfoSync">获取缓存信息</button>
+  <button bindtap="removeStorageSync">删除数据</button>
+  <button bindtap="clearStorageSync">清空本地缓存数据</button>
+</as-cell>

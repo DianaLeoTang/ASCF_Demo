@@ -1,0 +1,6 @@
+<as-cell title="设置最小20/最大值200"></as-cell>
+<slider value="100" bindchange="slider1change" min="20" max="200" show-value />
+<as-cell title="设置step：10"></as-cell>
+<slider value="60" bindchange="slider2change" step="10" show-value />
+<as-cell title="不显示当前value"></as-cell>
+<slider value="50" bindchange="slider3change" />

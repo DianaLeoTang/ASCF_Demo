@@ -1,0 +1,33 @@
+.item {
+  display: flex;
+  align-items: center;
+  margin: 24px 0;
+}
+.key {
+  margin-right: 8px;
+}
+.page_title .tit {
+  width: auto;
+  margin-right: 8px;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.6);
+  margin-bottom: 8px;
+  margin-left: 12px;
+}
+.page_title .page_input {
+  width: auto;
+  height: 46px;
+  background: rgba(0, 0, 0, 0.05);
+  padding-left: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.container_x {
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  padding: 0 16px;
+}
+.vertical_center {
+  width: 100%;
+}

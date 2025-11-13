@@ -1,0 +1,7 @@
+<view class="con_video">
+  <video controls="true" id="nativeVideo_same" src="{{src}}" class="nativeVideo" />
+  <view class="item">
+    <text class="key">播放/暂停</text>
+    <switch checked="{{ isPlay }}" bindchange="statusChange" />
+  </view>
+</view>

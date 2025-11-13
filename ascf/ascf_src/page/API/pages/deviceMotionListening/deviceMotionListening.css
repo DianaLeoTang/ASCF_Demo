@@ -1,0 +1,21 @@
+.container_directions {
+  padding: 24px 16px 0;
+}
+.coordinate_key {
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.6);
+  margin-right: 8px;
+}
+.coordinate_value {
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.9);
+}
+.coordinate_item {
+  display: flex;
+  margin-bottom: 12px;
+  line-height: 1;
+}
+.coordinate_switch {
+  display: flex;
+  margin-top: 24px;
+}

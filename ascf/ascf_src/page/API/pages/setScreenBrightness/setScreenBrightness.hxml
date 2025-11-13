@@ -1,0 +1,14 @@
+<as-cell title="亮度调整" subtitle="此调节仅限于元服务内，离开元服务后将不生效"></as-cell>
+<view class="brightness">
+  <image class="image" mode="widthFix" src="../../image/brightness_light.png" />
+  <slider value="{{brightness}}" bindchange="sliderChange" min="0" max="100" bindchanging="brightnessChanging" />
+  <image class="image" mode="widthFix" src="../../image/brightness_dark.png" />
+</view>
+<view class="item">
+  <view class="key">
+    屏幕常亮
+  </view>
+  <view class="value">
+    <switch bindchange="statusChange" />
+  </view>
+</view>

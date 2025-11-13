@@ -1,0 +1,77 @@
+<import src="../../../common/head.hxml"/>
+<import src="../../../common/foot.hxml"/>
+
+<view class="container">
+  <template is="head" data="{{title: 'open/get/Setting'}}"/>
+
+  <view class="page-body">
+    <form>
+      <view class="page-section">
+        <view class="asui-cells asui-cells_after-title">
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">地理位置</view>
+            </view>
+            <view class="asui-cell__bd">
+              <icon has:if="{{setting['scope.userLocation']}}" class="icon-small" type="success_no_circle" size="23"></icon>
+            </view>
+          </view>
+
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">模糊地理位置</view>
+            </view>
+            <view class="asui-cell__bd">
+              <icon has:if="{{setting['scope.userFuzzyLocation']}}" class="icon-small" type="success_no_circle" size="23"></icon>
+            </view>
+          </view>
+
+
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">相机权限</view>
+            </view>
+            <view class="asui-cell__bd">
+              <icon has:if="{{setting['scope.camera']}}" class="icon-small" type="success_no_circle" size="23"></icon>
+            </view>
+          </view>
+
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">蓝牙权限</view>
+            </view>
+            <view class="asui-cell__bd">
+              <icon has:if="{{setting['scope.bluetooth']}}" class="icon-small" type="success_no_circle" size="23"></icon>
+            </view>
+          </view>
+
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">添加日历事件权限</view>
+            </view>
+            <view class="asui-cell__bd">
+              <icon has:if="{{setting['scope.addPhoneCalendar']}}" class="icon-small" type="success_no_circle" size="23"></icon>
+            </view>
+          </view>
+
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">添加联系人权限</view>
+            </view>
+            <view class="asui-cell__bd">
+              <icon has:if="{{setting['scope.addPhoneContact']}}" class="icon-small" type="success_no_circle" size="23"></icon>
+            </view>
+          </view>
+        </view>
+      </view>
+    </form>
+
+    <view class="btn-area">
+      <button type="primary" bindtap="getSetting">获取用户的当前设置</button>
+      <button open-type="openSetting" type="default">打开设置页面</button>
+      <button type="primary" bindtap="toAuthorize">跳转授权接口</button>
+    </view>
+  </view>
+
+  <template is="foot"/>
+</view>

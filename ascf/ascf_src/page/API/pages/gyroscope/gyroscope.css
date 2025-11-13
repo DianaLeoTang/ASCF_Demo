@@ -1,0 +1,18 @@
+.page-body-xyz {
+  display: flex;
+  flex-direction: column;
+  margin-left: 20px
+}
+
+.page-body-controls {
+  margin-top: 30rpx;
+}
+.contentclass{
+  margin-inline-start: 10px;
+  font-size: 11px;
+  font-style: italic;
+  color: grey
+}
+.child{
+  margin-inline-start: 10px
+}

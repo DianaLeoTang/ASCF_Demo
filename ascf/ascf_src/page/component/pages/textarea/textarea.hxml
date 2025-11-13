@@ -1,0 +1,6 @@
+<as-cell title="输入区域高度固定" subtitle="文本超出最大高度会出现滚动条">
+  <textarea />
+</as-cell>
+<as-cell title="输入区域高度自适应" subtitle="文本超出最大高度会扩展text-area区域">
+  <textarea auto-height="{{true}}" maxlength="100" />
+</as-cell>

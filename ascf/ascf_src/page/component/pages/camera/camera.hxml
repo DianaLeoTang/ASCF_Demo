@@ -1,0 +1,8 @@
+<view class="con_camera">
+  <camera flash="auto" resolution="low" device-position="back" binderror="error" bindstop="stop"
+    bindinitdone="initdone">
+  </camera>
+  <button bindtap="takePhoto" class="btnclasss">拍照并保存</button>
+  <button bindtap="startRecord" class="btnclasss">开始录像</button>
+  <button type="primary" bindtap="stopRecord" class="btnclasss">结束录像并保存</button>
+</view>

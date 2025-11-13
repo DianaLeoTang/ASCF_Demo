@@ -1,0 +1,9 @@
+<as-cell title="通过HTML String渲染">
+     <textarea class="textarea-ui" maxlength="200" bindinput="bindKeyInput" value="{{htmlSnip}}" />
+    <button class="btn-ui" type="primary" bindtap="renderHtml">渲染HTML</button>
+    <view class="rich-text-ui">
+      <block has:if="{{renderedByHtml}}">
+        <rich-text nodes="{{htmlSnip}}"></rich-text>
+      </block>
+    </view>
+</as-cell>

@@ -1,0 +1,13 @@
+.switch-box {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.switch-label {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.6);
+    margin-right: 16px;
+    text-align: center;
+}

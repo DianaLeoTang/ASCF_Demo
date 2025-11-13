@@ -1,0 +1,13 @@
+.label {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.radio_label {
+  padding-left: 15px;
+  padding-right: 15px;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.6);
+}

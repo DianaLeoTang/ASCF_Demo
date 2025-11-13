@@ -1,0 +1,53 @@
+<form catchsubmit="formSubmit" catchreset="formReset">
+  <as-cell title="switch">
+    <switch name="switch" />
+  </as-cell>
+  <as-cell title="radio">
+    <radio-group class="group-ui" name="radio">
+      <label>
+        <view class="label-ui">
+          <radio value="radio1" />
+          <text>选项一</text>
+        </view>
+      </label>
+      <label>
+        <view class="label-ui">
+          <radio value="radio2" />
+          <text>选项二</text>
+        </view>
+      </label>
+    </radio-group>
+  </as-cell>
+  <as-cell title="checkbox">
+    <checkbox-group class="group-ui" name="checkbox">
+      <label>
+        <view class="label-ui">
+          <checkbox value="checkbox1" />
+          <text>选项一</text>
+        </view>
+      </label>
+      <label>
+        <view class="label-ui">
+          <checkbox value="checkbox2" />
+          <text>选项二</text>
+        </view>
+      </label>
+    </checkbox-group>
+  </as-cell>
+  <as-cell title="slider"></as-cell>
+  <slider value="50" name="slider" activeColor="{{activeColor}}" show-value></slider>
+  <as-cell title="input">
+    <input class="input-ui" name="input" placeholder="这是一个输入框" />
+  </as-cell>
+  <as-cell title="picker">
+    <picker name="picker" mode="date" value="{{date}}" start="{{startDay}}" end="{{endDay}}" bindchange="bindDateChange">
+      <view>当前选择: {{date}}</view>
+    </picker>
+  </as-cell>
+  <as-cell>
+    <view class="btn-ui">
+      <button type="primary" formType="submit">Submit</button>
+      <button formType="reset">Reset</button>
+    </view>
+  </as-cell>
+</form>

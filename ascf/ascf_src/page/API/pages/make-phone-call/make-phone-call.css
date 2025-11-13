@@ -1,0 +1,17 @@
+.page_title {
+  width: calc(100% - 32px);
+  position: absolute;
+  top: calc(50% - 100rpx);
+  transform: translate(-50%, -50%);
+  left: 50%;
+  padding: 0 16px;
+}
+.page_input {
+  width: auto;
+  height: 46px;
+  background: rgba(0, 0, 0, 0.05);
+  padding-left: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 24px;
+}

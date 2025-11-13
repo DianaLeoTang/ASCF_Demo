@@ -1,0 +1,127 @@
+{
+  "entryPagePath": "page/privacy/privacy",
+  "pages": [
+    "page/privacy/privacy",
+    "page/API/index",
+    "page/component/index",
+    "page/framework/index",
+    "page/open/index",
+    "page/component/pages/view/view",
+    "page/component/pages/scroll-view/scroll-view",
+    "page/component/pages/swiper/swiper",
+    "page/component/pages/movable-view/movable-view",
+    "page/component/pages/text/text",
+    "page/component/pages/icon/icon",
+    "page/component/pages/progress/progress",
+    "page/component/pages/rich-text/rich-text",
+    "page/component/pages/button/button",
+    "page/component/pages/checkbox/checkbox",
+    "page/component/pages/form/form",
+    "page/component/pages/input/input",
+    "page/component/pages/label/label",
+    "page/component/pages/picker/picker",
+    "page/component/pages/picker-view/picker-view",
+    "page/component/pages/radio/radio",
+    "page/component/pages/slider/slider",
+    "page/component/pages/switch/switch",
+    "page/component/pages/textarea/textarea",
+    "page/component/pages/navigator/navigator",
+    "page/component/pages/navigator/navigate/navigate",
+    "page/component/pages/navigator/redirect/redirect",
+    "page/component/pages/navigator/reLaunch/reLaunch",
+    "page/component/pages/image/image",
+    "page/component/pages/video/video",
+    "page/component/pages/map/map",
+    "page/component/pages/canvas/canvas",
+    "page/component/pages/camera/camera",
+    "page/component/pages/web-view/web-view",
+    "page/API/pages/showToast/toast/toast",
+    "page/API/pages/showToast/modal/modal",
+    "page/API/pages/showToast/loading/loading",
+    "page/API/pages/request/request",
+    "page/API/pages/upload-file/upload-file",
+    "page/API/pages/download-file/download-file",
+    "page/API/pages/webSocket/webSocket",
+    "page/API/pages/storage/storage",
+    "page/API/pages/image/image",
+    "page/API/pages/video/video",
+    "page/API/pages/get-location/get-location",
+    "page/API/pages/open-location/open-location",
+    "page/API/pages/get-fuzzy-location/get-fuzzy-location",
+    "page/API/pages/choose-location/choose-location",
+    "page/API/pages/getNetworkType/getNetworkType",
+    "page/API/pages/make-phone-call/make-phone-call",
+    "page/API/pages/deviceMotionListening/deviceMotionListening",
+    "page/API/pages/scan-code/scan-code",
+    "page/API/pages/vibrate/vibrate",
+    "page/API/pages/setNavigationBarTitle/setNavigationBarTitle",
+    "page/API/pages/set-tab-bar/set-tab-bar",
+    "page/API/pages/downRefresh/downRefresh",
+    "page/API/pages/page-scroll/page-scroll",
+    "page/API/pages/get-hxml-info/get-hxml-info",
+    "page/API/pages/navigator/navigator",
+    "page/API/pages/navigator/redirect/redirect",
+    "page/API/pages/navigator/navigate/navigate",
+    "page/API/pages/webSocket/webSocket",
+    "page/API/pages/request/request",
+    "page/API/pages/canIUse/canIUse",
+    "page/API/pages/calendar/calendar",
+    "page/API/pages/bluetooth/bluetooth",
+    "page/API/pages/contact/contact",
+    "page/API/pages/contact/add-contact/add-contact",
+    "page/API/pages/file/file",
+    "page/API/pages/get-ext-config/get-ext-config",
+    "page/API/pages/setScreenBrightness/setScreenBrightness",
+    "page/API/pages/wifi/wifi",
+    "page/open/pages/login/login",
+    "page/open/pages/getPhoneNumber/getPhoneNumber",
+    "page/open/pages/openSetting/openSetting",
+    "page/open/pages/authorize/authorize",
+    "page/open/pages/choose-address/choose-address",
+    "page/open/pages/choose-invoice-title/choose-invoice-title",
+    "page/open/pages/message/message"
+  ],
+  "subPackages": [
+    {
+      "root": "packageA",
+      "pages": [
+        "index/index"
+      ]
+    }
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "部分接口功能演示",
+    "navigationBarBackgroundColor": "#F1F3F5",
+    "backgroundColor": "#F1F3F5",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#000000",
+    "selectedColor": "#0A59F7",
+    "backgroundColor": "#F1F3F5",
+    "list": [
+      {
+        "pagePath": "page/component/index",
+        "iconPath": "image/icon_component.svg",
+        "selectedIconPath": "image/icon_component_HL.svg",
+        "text": "组件"
+      },
+      {
+        "pagePath": "page/API/index",
+        "iconPath": "image/icon_api.svg",
+        "selectedIconPath": "image/icon_api_HL.svg",
+        "text": "接口"
+      },
+      {
+        "pagePath": "page/open/index",
+        "iconPath": "image/icon_open.svg",
+        "selectedIconPath": "image/icon_open_HL.svg",
+        "text": "开放能力"
+      }
+    ]
+  },
+  "usingComponents": {
+    "as-cell": "asui/as-cell/as-cell"
+  }
+}

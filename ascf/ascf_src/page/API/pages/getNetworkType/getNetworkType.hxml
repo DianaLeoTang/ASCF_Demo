@@ -1,0 +1,4 @@
+<view class="container_x">
+  <view class="networkType">{{networkType}}</view>
+  <button type="primary" class="vertical_center" bindtap="getNetWorkType">点击获取网络状态</button>
+</view>

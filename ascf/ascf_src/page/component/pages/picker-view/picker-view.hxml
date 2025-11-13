@@ -1,0 +1,15 @@
+<as-cell title="{{year}}年{{month}}月{{period}}">
+  <picker-view class="picker-view-ui" indicator-style="height: 50px;" value="{{value}}" bindchange="bindChange">
+    <picker-view-column>
+      <view class="picker-view-column-ui" has:for="{{years}}" has:key="{{years}}">{{item}}年</view>
+    </picker-view-column>
+    <picker-view-column>
+      <view class="picker-view-column-ui" has:for="{{months}}" has:key="{{months}}">{{item}}月</view>
+    </picker-view-column>
+    <picker-view-column>
+      <view class="picker-view-column-ui" has:for="{{periodsIdx}}" has:key="{{periodsIdx}}">
+        {{periods[item]}}
+      </view>
+    </picker-view-column>
+  </picker-view>
+</as-cell>

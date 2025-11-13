@@ -1,0 +1,10 @@
+.label-ui {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.checkbox-3 {
+  display: flex;
+}

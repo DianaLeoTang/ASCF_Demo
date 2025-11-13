@@ -1,0 +1,5 @@
+{
+  "env": {
+    "CustomData": "第三方平台可以在extConfig.json文件中创建自定义数据以方便业务需求"
+  }
+}

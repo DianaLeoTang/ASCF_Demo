@@ -1,0 +1,7 @@
+<view class="container_x">
+  <view class="page_title">
+    <view class="tit">页面标题</view>
+    <input type="text" class="page_input" bindinput="titleChange" placeholder="标题设置" />
+  </view>
+  <button type="primary" class="vertical_center" bind:tap="setTitle" disabled="{{ title == '' }}">点击修改标题</button>
+</view>

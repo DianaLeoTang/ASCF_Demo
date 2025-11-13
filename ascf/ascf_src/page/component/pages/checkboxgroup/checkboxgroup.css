@@ -1,0 +1,14 @@
+@import "../../../common/lib/asui.css";
+
+.checkbox{
+  margin-right: 20rpx;
+}
+.myScoll {
+  width: 100%;
+  background-color: #F0F4F3;
+  height: 1300rpx;
+  white-space: nowrap;
+}
+.page-section-title{
+  margin: 20rpx 0;
+}

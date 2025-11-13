@@ -1,0 +1,6 @@
+<as-cell title="本地资源">
+  <image class="image" mode="widthFix" src="../../image/roadway.png" />
+</as-cell>
+<as-cell title="线上资源">
+  <image class="image" mode="widthFix" src="https://h5hosting-drcn.dbankcdn.cn/cch5/wallet/ascf-cn/landscape.jpg" />
+</as-cell>

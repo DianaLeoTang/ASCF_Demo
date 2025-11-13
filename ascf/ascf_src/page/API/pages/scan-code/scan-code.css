@@ -1,0 +1,35 @@
+.page_title {
+  width: calc(100% - 32px);
+  position: absolute;
+  top: calc(50% - 176rpx);
+  transform: translate(-50%, -50%);
+  left: 50%;
+  padding: 0 16px;
+}
+.page_title .tit {
+  width: auto;
+  margin-right: 8px;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.6);
+  margin-bottom: 8px;
+  margin-left: 12px;
+}
+.page_title .result {
+  width: auto;
+  height: 30px;
+  line-height: 30px;
+  background: rgba(0, 0, 0, 0.05);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.page_title .res {
+  height: 100%;
+  overflow: auto;
+}
+::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+  color: transparent;
+}

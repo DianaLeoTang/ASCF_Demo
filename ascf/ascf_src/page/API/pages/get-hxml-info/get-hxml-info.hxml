@@ -1,0 +1,35 @@
+<view>
+	<view class="page-body-center">
+		<view class="page-section">
+			<movable-area class="movable">
+				<movable-view id="movabletarget" class="target" direction="all" bindchange="select">
+					Drag
+				</movable-view>
+			</movable-area>
+		</view>
+	</view>
+	<view class="item">
+		<view class="key">left</view>
+		<view class="value">{{left}}</view>
+	</view>
+	<view class="item">
+		<view class="key">right</view>
+		<view class="value">{{right}}</view>
+	</view>
+	<view class="item">
+		<view class="key">top</view>
+		<view class="value">{{top}}</view>
+	</view>
+	<view class="item">
+		<view class="key">bottom</view>
+		<view class="value">{{bottom}}</view>
+	</view>
+	<view class="item">
+		<view class="key">width</view>
+		<view class="value">{{width}}</view>
+	</view>
+	<view class="item">
+		<view class="key">height</view>
+		<view class="value">{{height}}</view>
+	</view>
+</view>

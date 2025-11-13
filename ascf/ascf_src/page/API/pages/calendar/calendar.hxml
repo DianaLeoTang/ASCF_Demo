@@ -1,0 +1,6 @@
+<view class="container_x">
+  <view class="vertical_center">
+    <button type="primary" bindtap="addPhoneCalendar">添加一次性提醒日程</button>
+    <button type="primary" bindtap="addPhoneRepeatCalendar">添加每月重复日程</button>
+  </view>
+</view>

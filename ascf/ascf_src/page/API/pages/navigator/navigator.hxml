@@ -1,0 +1,6 @@
+<as-cell title="以下展示使用接口跳转页面能力">
+  <button bind:tap="navigate">保留当前页面,跳转到新页面</button>
+  <button bind:tap="navigateToSubPackages">保留当前页面,跳转到分包页面</button>
+  <button bind:tap="redirect">关闭当前页面,跳转到新页面</button>
+  <button bind:tap="switchTab">跳转到开放能力Tab页</button>
+</as-cell>

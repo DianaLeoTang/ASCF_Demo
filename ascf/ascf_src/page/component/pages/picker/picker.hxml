@@ -1,0 +1,47 @@
+<as-cell>
+  <picker range="{{array}}" value="{{index}}" bindchange="bindChange" bindcancel="bindCancel">
+    <view class="picker">
+      <view>
+        <view class="picker-title">普通选择器</view>
+        <view class="picker-content">当前选择：{{array[index]}}</view>
+      </view>
+      <image class="picker-arrow" src="/image/toggle_arrow_right.svg" />
+    </view>
+  </picker>
+  <picker mode="multiSelector" range="{{multiArray}}" value="{{multiIndex}}" bindchange="bindMultiPickerChange" bindcolumnchange="bindMultiPickerColumnChange" bindcancel="bindCancel">
+    <view class="picker">
+      <view>
+        <view class="picker-title">多列选择器</view>
+        <view class="picker-content">当前选择：{{multiArray[0][multiIndex[0]]}}，{{multiArray[1][multiIndex[1]]}}， {{multiArray[2][multiIndex[2]]}}</view>
+      </view>
+      <image class="picker-arrow" src="/image/toggle_arrow_right.svg" />
+    </view>
+  </picker>
+  <picker mode="time" value="{{time}}" start="{{startTime}}" end="{{endTime}}" bindchange="bindTimeChange" bindcancel="bindCancel">
+    <view class="picker">
+      <view>
+        <view class="picker-title">时间选择器</view>
+        <view class="picker-content">当前选择：{{time}}</view>
+      </view>
+      <image class="picker-arrow" src="/image/toggle_arrow_right.svg" />
+    </view>
+  </picker>
+  <picker mode="date" value="{{date}}" start="{{startDay}}" end="{{endDay}}" bindchange="bindDateChange" bindcancel="bindCancel">
+    <view class="picker">
+      <view>
+        <view class="picker-title">日期选择器</view>
+        <view class="picker-content">当前选择：{{date}}</view>
+      </view>
+      <image class="picker-arrow" src="/image/toggle_arrow_right.svg" />
+    </view>
+  </picker>
+  <picker mode="region" value="{{region}}" bindchange="bindRegionChange" bindcancel="bindCancel">
+    <view class="picker">
+      <view>
+        <view class="picker-title">省市区选择器</view>
+        <view class="picker-content">当前选择：{{region[0]}}，{{region[1]}}，{{region[2]}}</view>
+      </view>
+      <image class="picker-arrow" src="/image/toggle_arrow_right.svg" />
+    </view>
+  </picker>
+</as-cell>

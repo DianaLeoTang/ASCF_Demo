@@ -1,0 +1,10 @@
+.canvas {
+  height: 300px;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.btn-ui {
+  margin-top: 24px;
+  justify-content: center;
+}

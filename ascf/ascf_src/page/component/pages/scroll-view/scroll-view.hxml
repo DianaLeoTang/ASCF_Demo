@@ -1,0 +1,21 @@
+<as-cell title="Vertical Scroll" subtitle="纵向滚动">
+  <scroll-view class="scroll-view_V" scroll-y="true" bindscrolltoupper="upper" bindscroll="scroll" bindscrolltolower="lower">
+    <view id="demo1" class="scroll-view-item demo-text-1"></view>
+    <view id="demo2" class="scroll-view-item demo-text-2"></view>
+    <view id="demo3" class="scroll-view-item demo-text-3"></view>
+  </scroll-view>
+</as-cell>
+<as-cell title="Horizontal Scroll" subtitle="横向滚动">
+  <scroll-view class="scroll-view_H" scroll-x="true" bindscroll="scroll" style="width: 100%" scroll-left="{{scrollLeft}}">
+    <view id="demo1" class="scroll-view-item_H demo-text-1"></view>
+    <view id="demo2" class="scroll-view-item_H demo-text-2"></view>
+    <view id="demo3" class="scroll-view-item_H demo-text-3"></view>
+  </scroll-view>
+</as-cell>
+<as-cell title="自定义下拉刷新" subtitle="自定义:">
+  <scroll-view class="scroll-view_V" scroll-y="true" refresher-background="{{refresherbackground}}" refresher-enabled="{{true}}">
+    <view id="demo1" class="scroll-view-item demo-text-1"></view>
+    <view id="demo2" class="scroll-view-item demo-text-2"></view>
+    <view id="demo3" class="scroll-view-item demo-text-3"></view>
+  </scroll-view>
+</as-cell>

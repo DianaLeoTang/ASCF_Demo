@@ -1,0 +1,8 @@
+{
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "as-container": "asui/as-container/as-container",
+    "as-toggle-list": "asui/as-toggle-list/as-toggle-list",
+    "set-tab-bar": "page/API/pages/set-tab-bar/set-tab-bar"
+  }
+}

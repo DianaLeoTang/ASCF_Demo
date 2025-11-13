@@ -1,0 +1,3 @@
+<view class="container_x">
+  <button type="primary" bindtap="requestSubscribeMessage" class="vertical_center">订阅消息</button>
+</view>

@@ -1,0 +1,16 @@
+<view class="container">
+  <view class="page-body">
+    <view class="page-section">
+      <view class="text-form">异步设备电池信息{{BatteryInfo}}</view>
+      <view class="btn-area">
+        <button bindtap="getBatteryInfo" class="page-body-button" type="primary">getBatteryInfo</button>
+      </view>
+    </view>
+    <view class="page-section">
+      <view class="text-form"> 同步获取设备电池信息{{BatteryInfoSync}}</view>
+      <view class="btn-area">
+        <button bindtap="getBatteryInfoSync" class="page-body-button" type="primary">getBatteryInfoSync</button>
+      </view>
+    </view>
+  </view>
+</view>

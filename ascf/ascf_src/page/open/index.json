@@ -1,0 +1,7 @@
+{
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "as-container": "asui/as-container/as-container",
+    "as-toggle-list": "asui/as-toggle-list/as-toggle-list"
+  }
+}

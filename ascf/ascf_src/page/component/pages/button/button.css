@@ -1,0 +1,11 @@
+.minibtn-ui {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-ui {
+  justify-content: center;
+  align-self: center;
+  margin-bottom: 16px;
+}

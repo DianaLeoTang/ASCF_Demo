@@ -1,0 +1,3 @@
+<view class="container_x">
+  <button type="primary" bindtap="requestTask" class="vertical_center">发起请求</button>
+</view>

@@ -1,0 +1,48 @@
+<view class="container">
+  <view class="page-body">
+    <view class="page-section">
+      <form bindsubmit="openLocation">
+        <view class="asui-cells asui-cells_after-title">
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">经度</view>
+            </view>
+            <view class="asui-cell__bd">
+              <input class="asui-input" bindinput="bindLongitudeInput" type="text" value="{{value.longitude}}"
+                name="longitude" />
+            </view>
+          </view>
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">纬度</view>
+            </view>
+            <view class="asui-cell__bd">
+              <input class="asui-input" bindinput="bindLatitudeInput" type="text" value="{{value.latitude}}"
+                name="latitude" />
+            </view>
+          </view>
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">位置名称</view>
+            </view>
+            <view class="asui-cell__bd">
+              <input class="asui-input" type="text" bindinput="bindNameInput" value="{{value.name}}" name="name" />
+            </view>
+          </view>
+          <view class="asui-cell asui-cell_input">
+            <view class="asui-cell__hd">
+              <view class="asui-label">详细位置</view>
+            </view>
+            <view class="asui-cell__bd">
+              <input class="asui-input" type="text" bindinput="bindAddressInput" value="{{value.address}}"
+                name="address" />
+            </view>
+          </view>
+        </view>
+        <view class="btn-area">
+          <button type="primary" formType="submit">打开地图查看位置</button>
+        </view>
+      </form>
+    </view>
+  </view>
+</view>

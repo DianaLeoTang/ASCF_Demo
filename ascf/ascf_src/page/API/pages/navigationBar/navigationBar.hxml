@@ -1,0 +1,10 @@
+<import src="../../../common/head.hxml"/>
+<import src="../../../common/foot.hxml"/>
+
+<view class="container">
+     <view class="page-body">
+        <button type="primary" bindtap="setNavigationBarTitle">设置标题</button>
+        <button type="primary" bindtap="setNavigationBarColor">设置颜色</button>
+        <button type="primary" bindtap="navigateToNextPage">跳转下一页</button>
+      </view>
+</view>

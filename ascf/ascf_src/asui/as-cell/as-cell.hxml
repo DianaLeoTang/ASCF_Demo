@@ -1,0 +1,11 @@
+<view class="cell">
+  <view class="title" has:if="{{title}}">
+    <text>{{title}}</text>
+  </view>
+  <view class="subtitle" has:if="{{subtitle}}">
+    <text>{{subtitle}}</text>
+  </view>
+  <view class="content">
+    <slot></slot>
+  </view>
+</view>

@@ -1,0 +1,8 @@
+<as-cell title="选中的值：{{changeData}}">
+  <checkbox-group bindchange="checkboxChange">
+    <label class="label" has:for="{{items}}" has:key="{{item.value}}">
+      <checkbox value="{{item.value}}" checked="{{item.checked}}" disabled="{{item.disabled}}" />
+      <view class="checkbox_label">{{item.name}}</view>
+    </label>
+  </checkbox-group>
+</as-cell>

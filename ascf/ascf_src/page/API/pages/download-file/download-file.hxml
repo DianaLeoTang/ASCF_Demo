@@ -1,0 +1,4 @@
+<as-cell class="container">
+  <image src="{{src}}" />
+  <button bindtap="downloadImage">保存图片</button> 
+</as-cell>

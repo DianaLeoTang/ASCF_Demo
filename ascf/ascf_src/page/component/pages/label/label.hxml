@@ -1,0 +1,31 @@
+<as-cell title="表单组件在label内">
+  <checkbox-group>
+    <view has:for="{{checkboxItems}}">
+      <label class="label-ui">
+        <checkbox value="{{item.name}}" checked="{{item.checked}}"></checkbox>
+        <text>{{item.value}}</text>
+      </label>
+    </view>
+  </checkbox-group>
+</as-cell>
+<as-cell title="label用for标识表单组件">
+  <radio-group>
+    <view class="label-ui" has:for="{{radioItems}}">
+      <radio id="{{item.name}}" value="{{item.name}}" checked="{{item.checked}}"></radio>
+      <label for="{{item.name}}">
+        <text>{{item.name}}</text>
+      </label>
+    </view>
+  </radio-group>
+</as-cell>
+<as-cell title="label内有多个时选择第一个">
+  <label>
+    <view class="label-ui">
+      <checkbox>选项一</checkbox>
+    </view>
+    <view class="label-ui">
+      <checkbox>选项二</checkbox>
+    </view>
+    <view>点击该label下的文字默认选中第一个checkbox</view>
+  </label>
+</as-cell>

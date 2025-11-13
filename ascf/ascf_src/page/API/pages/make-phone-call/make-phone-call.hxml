@@ -1,0 +1,6 @@
+<view class="container_x">
+  <view class="page_title">
+    <input class="page_input" type="number" placeholder="请输入电话号码" bindinput="numberChange" />
+  </view>
+  <button type="primary" class="vertical_center" bind:tap="phoneCall" disabled="{{number == 0}}">点击拨打电话</button>
+</view>

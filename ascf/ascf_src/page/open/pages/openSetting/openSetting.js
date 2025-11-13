@@ -1,0 +1,5 @@
+Page({
+  openSetting() {
+    has.openSetting()
+  },
+})

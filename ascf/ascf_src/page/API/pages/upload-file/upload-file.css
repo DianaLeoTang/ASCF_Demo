@@ -1,0 +1,10 @@
+.image {
+  width: 100%;
+  height: 360rpx;
+}
+
+.image-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,5 @@
+<view class="container_x">
+  <view class="login_tips">登录华为账号</view>
+  <button has:if="{{!isLogin}}" type="primary" class="vertical_center" bind:tap="login">账号登录</button>
+  <view has:else class="login_success vertical_center">已获取openID</view>
+</view>

@@ -1,0 +1,11 @@
+.rect {
+  width: 100rpx;
+  height: 100rpx;
+  background-color: #ccc;
+}
+.container {
+  padding-bottom: 24px;
+}
+.filling-area {
+  height: 1500rpx;
+}

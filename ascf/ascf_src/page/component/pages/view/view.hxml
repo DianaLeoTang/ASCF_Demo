@@ -1,0 +1,14 @@
+<as-cell title="flex-direction: row" subtitle="横向布局">
+  <view class="grid-wrp">
+    <view class="flex-item demo-text-1" hover-class="btn_hover1"></view>
+    <view class="flex-item demo-text-2" hover-class="btn_hover2"></view>
+    <view class="flex-item demo-text-3" hover-class="btn_hover3"></view>
+  </view>
+</as-cell>
+<as-cell title="flex-direction: column" subtitle="纵向布局">
+  <view class="flex-wrp">
+    <view class="flex-item-V demo-text-1" hover-class="btn_hover1"></view>
+    <view class="flex-item-V demo-text-2" hover-class="btn_hover2"></view>
+    <view class="flex-item-V demo-text-3" hover-class="btn_hover3"></view>
+  </view>
+</as-cell>

@@ -1,0 +1,39 @@
+<import src="../../../common/head.hxml"/>
+<import src="../../../common/foot.hxml"/>
+
+<view class="container">
+  <template is="head" data="{{title: 'getSystemInfo'}}"/>
+
+  <view class="page-body">
+    <view class="page-section">
+      <view class="asui-cells asui-cells_after-title">
+        <scroll-view class="myScoll" scroll-x="true">
+         {{systemInfo}}
+        </scroll-view>
+      </view>
+      <view class="btn-area">
+        <button type="primary" bindtap="getSystemInfoSync">获取手机系统信息</button>
+      </view>
+            <view>手机品牌---{{brand}}</view>
+            <view>手机型号---{{model}}</view>
+            <view>手机屏幕宽度，单位 px---{{screenWidth}}</view>
+            <view>手机屏幕高度，单位 px---{{screenHeight}}</view>
+            <view>手机可使用窗口宽度，单位 px---{{windowWidth}}</view>
+            <view>手机可使用窗口高度，单位 px---{{windowHeight}}</view>
+            <view>手机状态栏的高度，单位 px---{{statusBarHeight}}</view>
+            <view>手机导航栏的高度，单位 px---{{indicatorHeight}}</view>
+            <view>当前手机系统的语言，例如：zh_CN---{{language}}</view>
+            <view>ASCF框架的版本号，SDKVersion是三位版本号，由[大版本].[小版本].[修订版本]三部分组成，例如：1.0.0---{{SDKVersion}}</view>
+            <view>系统API版本，例如在HarmonyOS 5.0，返回12---{{OSApiVersion}}</view>
+            <view>用户设置字体大小（单位 px）---{{fontSizeSetting}}</view>
+            <view>手机蓝牙的系统权限开关---{{bluetoothEnabled}}</view>
+            <view>手机地理位置的系统开关---{{locationEnabled}}</view>
+            <view>手机Wi-Fi的系统开关---{{wifiEnabled}}</view>
+            <view>设备方向---{{deviceOrientation}}</view>
+            <view>系统当前主题，取值为`light`或`dark`---{{theme}}</view>
+
+    </view>
+  </view>
+
+  <template is="foot"/>
+</view>

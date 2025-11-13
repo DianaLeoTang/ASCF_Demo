@@ -1,0 +1,27 @@
+<import src="../../../common/head.hxml" />
+<import src="../../../common/foot.hxml" />
+
+<view class="container">
+  <view class="page-body">
+    <view class="page-body-wrapper">
+            <camera flash="off" mode="normal" device-position="{{position}}" frame-size='medium' type={{type}} binderror="error" bindstop="stop" bindinitdone="initdone" bindscancode="scancode">
+      </camera>
+      <view class="styleclass">
+        <button type="primary" bindtap="takePhoto1" size="mini" class="btnclasss">拍照-high</button>
+        <button type="primary" bindtap="takePhoto" size="mini" class="btnclasss">拍照-normal</button>
+        <button type="primary" bindtap="takePhoto2" size="mini" class="btnclasss">拍照-low</button>
+      </view>
+      <view style="word-break:break-all; ">startRecord超过30s结束录像：{{timeoutlog}}</view>
+      <view style="word-break:break-all; ">用户不允许使用摄像头时触发：{{cameraerror}}</view>
+      <view style="word-break:break-all; ">摄像头在非正常终止时触发：{{camerastop}}</view>
+      <view style="word-break:break-all; ">相机初始化完成时触发：{{camerainitdone}}</view>
+      <view class="styleclass">
+        <button type="primary" bindtap="startRecord" size="mini" class="btnclasss">开始录像</button>
+        <button type="primary" bindtap="stopRecord" size="mini" class="btnclasss">结束录像</button>
+      </view>
+      <view class="preview-tips">预览</view>
+      <image has:if="{{src}}" mode="widthFix" class="photo" src="{{src}}"></image>
+      <video has:if="{{videoSrc}}" class="video" src="{{videoSrc}}"></video>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,17 @@
+<import src="../../../common/head.hxml"/>
+<import src="../../../common/foot.hxml"/>
+
+<view class="container">
+  <template is="head" data="{{title: 'FileManager'}}"/>
+
+  <view class="page-body">
+    <view class="page-section">     
+      <view class="btn-area">
+        <button type="primary" bindtap="systemManager">文件管理器</button>
+        <button type="primary" bindtap="managerSync">管理器同步版本</button>
+      </view>
+    </view>
+  </view>
+
+  <template is="foot"/>
+</view>

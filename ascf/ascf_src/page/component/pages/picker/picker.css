@@ -1,0 +1,25 @@
+.picker-title {
+  font-size: 16px;
+  line-height: 21px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.9)
+}
+
+.picker {
+  display: flex;
+  align-items: center;
+  border-bottom: .5px solid #18243133;
+  padding: 11px 0;
+}
+
+.picker-content {
+  font-size: 14px;
+  line-height: 19px;
+  color:rgba(0, 0, 0, 0.6)
+}
+
+.picker-arrow {
+  margin-left: auto;
+  width: 24px;
+  height: 24px;
+}

@@ -1,0 +1,40 @@
+page{
+  line-height: 1;
+}
+.imageclass {
+  width: 100%;
+  margin-bottom:50rpx;
+}
+.con_image {
+  padding: 50rpx 33rpx 110rpx;
+}
+.preview {
+  margin-top: 25rpx;
+  margin-bottom: 50rpx;
+}
+.item {
+  margin-bottom: 25rpx;
+  line-height: 1;
+  width: 100%;
+  display: flex;
+}
+.key {
+  white-space: nowrap;
+  margin-right: 8px;
+  font-size: 34rpx;
+  color: rgba(0, 0, 0, 0.6);
+  height: 32rpx;
+}
+.value {
+  height: 34rpx;
+  width: 544rpx;
+  overflow-x: auto;
+  font-size: 32rpx;
+  color: rgba(0, 0, 0, 0.9);
+}
+::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+  color: transparent;
+}
